@@ -1,0 +1,1 @@
+{"buildCommand":"if [ -n \"$SUPABASE_PUBLISHABLE_KEY\" ]; then sed -i \"s/PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE/$SUPABASE_PUBLISHABLE_KEY/g\" index.html; fi","outputDirectory":"."}

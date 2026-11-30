@@ -1,0 +1,2070 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Update Dental Care — Rajbari | Your Smile, Our Care</title>
+    <meta name="description" content="Update Dental Care, Panna Chattor, Nannu Tower, Rajbari. Dr. Riazul Islam, Oral & Dental Surgeon. Root canal, scaling, whitening, braces, kids care and implants. Call 01742-011251." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6fbfb;
+        --surface: #ffffff;
+        --surface-2: #e9f5f3;
+        --ink: #10312f;
+        --ink-soft: #44605d;
+        --line: #d7e8e4;
+        --teal: #0b7a72;
+        --teal-deep: #075e57;
+        --teal-bright: #12a594;
+        --accent-soft: #d9f2ec;
+        --gold: #e8a33d;
+        --fb: #1877f2;
+        --shadow: 0 10px 30px rgba(7, 94, 87, 0.10);
+        --radius: 18px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a1514;
+          --surface: #12211f;
+          --surface-2: #162825;
+          --ink: #e6f2f0;
+          --ink-soft: #a7c2bd;
+          --line: #24403c;
+          --teal: #2bb3a3;
+          --teal-deep: #8fd8cd;
+          --teal-bright: #2bb3a3;
+          --accent-soft: #173330;
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Plus Jakarta Sans", "Hind Siliguri", system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+      .bn { font-family: "Hind Siliguri", "Plus Jakarta Sans", sans-serif; }
+      img { max-width: 100%; display: block; }
+      a { color: var(--teal-deep); }
+      .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 50;
+        background: color-mix(in srgb, var(--surface) 92%, transparent);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-in { display: flex; align-items: center; gap: 14px; padding: 10px 0; }
+      .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: var(--ink); margin-right: auto; min-height: 44px; }
+      .brand-logo { width: 46px; height: 46px; flex: none; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); background: #fff; }
+      .brand-name { font-weight: 800; font-size: 1.13rem; line-height: 1.15; letter-spacing: -0.01em; }
+      .brand-sub { font-size: 0.78rem; color: var(--ink-soft); font-weight: 600; }
+      nav.main-nav { display: flex; gap: 4px; }
+      nav.main-nav a {
+        color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem;
+        padding: 10px 12px; border-radius: 10px; min-height: 44px; display: inline-flex; align-items: center;
+      }
+      nav.main-nav a:hover { background: var(--surface-2); }
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-align: center;
+        font-weight: 700; font-size: 0.98rem; text-decoration: none; cursor: pointer;
+        border: none; border-radius: 999px; padding: 12px 22px; min-height: 48px;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-primary { background: var(--teal); color: #fff; }
+      .btn-primary:hover { background: var(--teal-deep); color: #fff; }
+      @media (prefers-color-scheme: dark) { .btn-primary:hover { background: var(--teal-bright); color: #06231f; } }
+      .btn-ghost { background: var(--surface); color: var(--teal-deep); border: 1.5px solid var(--teal); }
+      .btn-call { background: var(--teal); color: #fff; padding: 10px 18px; min-height: 44px; font-size: 0.92rem; }
+      .btn svg { width: 18px; height: 18px; flex: none; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 44px 0 8px; }
+      .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; }
+      .hero h1 { font-size: clamp(2.3rem, 5.4vw, 3.6rem); line-height: 1.06; letter-spacing: -0.02em; margin: 0 0 6px; font-weight: 800; }
+      .hero h1 .hl { color: var(--teal); }
+      .hero-bn { font-size: clamp(1.25rem, 2.6vw, 1.6rem); font-weight: 600; color: var(--teal-deep); margin: 0 0 14px; }
+      .hero p.lede { font-size: 1.08rem; color: var(--ink-soft); margin: 0 0 24px; max-width: 34rem; }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+      .hero-slider { position: relative; border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); }
+      .hero-track { display: flex; transition: transform 0.6s ease; }
+      .hero-slide { position: relative; flex: 0 0 100%; margin: 0; }
+      .hero-slide img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 10 / 8; }
+      .hero-slide figcaption {
+        position: absolute; left: 14px; bottom: 14px; max-width: calc(100% - 140px);
+        background: rgba(6, 35, 31, 0.78); color: #fff;
+        font-weight: 700; font-size: 0.92rem; padding: 7px 16px; border-radius: 999px;
+      }
+      .hero-arrow {
+        position: absolute; top: 50%; transform: translateY(-50%); z-index: 3;
+        width: 44px; height: 44px; border-radius: 50%; border: none; cursor: pointer;
+        background: rgba(255, 255, 255, 0.92); color: var(--teal-deep);
+        display: grid; place-items: center; box-shadow: 0 4px 14px rgba(6, 35, 31, 0.25);
+      }
+      .hero-arrow svg { width: 20px; height: 20px; }
+      .hero-arrow.prev { left: 12px; }
+      .hero-arrow.next { right: 12px; }
+      .hero-dots { position: absolute; right: 16px; bottom: 18px; display: flex; gap: 8px; z-index: 3; }
+      .hero-dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #fff; background: rgba(255, 255, 255, 0.4); cursor: pointer; padding: 0; }
+      .hero-dot.active { background: #fff; }
+      .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+      .quick-strip {
+        margin-top: 34px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+      }
+      .quick {
+        background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 16px 18px; display: flex; gap: 12px; align-items: flex-start;
+      }
+      .quick .ic { width: 40px; height: 40px; flex: none; border-radius: 11px; background: var(--accent-soft); display: grid; place-items: center; }
+      .quick .ic svg { width: 20px; height: 20px; stroke: var(--teal-deep); }
+      .quick b { display: block; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); margin-bottom: 2px; }
+      .quick span, .quick a { font-weight: 700; font-size: 1rem; color: var(--ink); text-decoration: none; }
+      .quick small { display: block; color: var(--ink-soft); font-weight: 500; }
+
+      /* ---------- Sections ---------- */
+      section { padding: 52px 0 8px; }
+      .sec-head { text-align: center; max-width: 40rem; margin: 0 auto 30px; }
+      .sec-head h2 { font-size: clamp(1.7rem, 3.6vw, 2.3rem); margin: 0 0 8px; letter-spacing: -0.015em; font-weight: 800; }
+      .sec-head h2::after { content: ""; display: block; width: 54px; height: 4px; border-radius: 4px; background: var(--teal-bright); margin: 12px auto 0; }
+      .sec-head p { color: var(--ink-soft); margin: 0; }
+
+      /* About doctor */
+      .doctor-card {
+        background: var(--surface); border: 1px solid var(--line); border-radius: 24px;
+        box-shadow: var(--shadow); display: grid; grid-template-columns: 0.9fr 1.1fr; overflow: hidden;
+      }
+      .doctor-card img { width: 100%; height: 100%; object-fit: cover; min-height: 320px; }
+      .doctor-body { padding: 34px 36px; }
+      .doctor-body h3 { font-size: 1.65rem; margin: 0 0 2px; letter-spacing: -0.01em; }
+      .doctor-role { color: var(--teal); font-weight: 700; margin: 0 0 16px; }
+      .doctor-body p { color: var(--ink-soft); margin: 0 0 14px; }
+      .doctor-points { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; }
+      .doctor-points li { display: flex; gap: 10px; align-items: flex-start; font-weight: 600; }
+      .doctor-points svg { width: 20px; height: 20px; flex: none; margin-top: 2px; stroke: var(--teal); }
+
+      /* Services */
+      .svc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .svc {
+        background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius);
+        overflow: hidden; cursor: pointer; text-align: left; width: 100%; padding: 0;
+        font: inherit; color: inherit; display: block;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      }
+      .svc:hover { border-color: var(--teal-bright); }
+      .svc:focus-visible { outline: 2px solid var(--teal-bright); outline-offset: 2px; }
+      .svc.active { border-color: var(--teal); box-shadow: var(--shadow); }
+      .svc-photo { width: 100%; height: 168px; object-fit: cover; }
+      .svc-body { padding: 18px 22px 20px; display: block; }
+      .svc h3 { margin: 0 0 2px; font-size: 1.12rem; }
+      .svc .bn-name { color: var(--teal); font-weight: 600; font-size: 0.95rem; margin: 0 0 8px; display: block; }
+      .svc .svc-desc { margin: 0 0 12px; color: var(--ink-soft); font-size: 0.95rem; display: block; }
+      .svc-more {
+        display: inline-flex; align-items: center; gap: 6px;
+        font-weight: 700; font-size: 0.9rem; color: var(--teal-deep);
+      }
+      .svc-more svg { width: 16px; height: 16px; transition: transform 0.2s ease; }
+      .svc.active .svc-more svg { transform: rotate(180deg); }
+
+      /* Service detail panel */
+      .svc-detail {
+        margin-top: 16px; background: var(--surface); border: 1.5px solid var(--teal);
+        border-radius: 24px; box-shadow: var(--shadow); overflow: hidden;
+        display: grid; grid-template-columns: 0.9fr 1.1fr;
+      }
+      .svc-detail[hidden] { display: none; }
+      .svc-detail img { width: 100%; height: 100%; object-fit: cover; min-height: 260px; }
+      .svc-detail-body { padding: 28px 30px; }
+      .svc-detail-body h3 { margin: 0 0 2px; font-size: 1.5rem; letter-spacing: -0.01em; }
+      .svc-detail-body .bn-name { color: var(--teal); font-weight: 600; margin: 0 0 12px; }
+      .svc-detail-body > p { color: var(--ink-soft); margin: 0 0 14px; }
+      .svc-points { list-style: none; padding: 0; margin: 0 0 20px; display: grid; gap: 9px; }
+      .svc-points li { display: flex; gap: 10px; align-items: flex-start; font-weight: 600; font-size: 0.97rem; }
+      .svc-points svg { width: 19px; height: 19px; flex: none; margin-top: 2px; stroke: var(--teal); }
+      .svc-price {
+        background: var(--accent-soft); border-radius: 14px; padding: 16px 18px; margin-bottom: 18px;
+      }
+      .svc-price b { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); margin-bottom: 3px; }
+      .svc-price .price-main { font-size: 1.2rem; font-weight: 800; color: var(--teal-deep); }
+      .svc-price p { margin: 4px 0 0; font-size: 0.9rem; color: var(--ink-soft); }
+      .svc-price a { font-weight: 700; color: var(--teal-deep); text-decoration: none; white-space: nowrap; }
+      .svc-price a:hover { text-decoration: underline; }
+      .svc-detail-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+      @media (max-width: 900px) {
+        .svc-detail { grid-template-columns: 1fr; }
+        .svc-detail img { min-height: 0; max-height: 260px; }
+      }
+
+      /* Before & after */
+      .ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .ba { position: relative; border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); }
+      .ba img { width: 100%; height: 340px; object-fit: cover; object-position: center 38%; }
+      .ba figcaption {
+        position: absolute; top: 14px; left: 14px; background: rgba(6, 35, 31, 0.78); color: #fff;
+        font-weight: 700; font-size: 0.9rem; padding: 7px 16px; border-radius: 999px; letter-spacing: 0.04em;
+      }
+      .ba-note { text-align: center; color: var(--ink-soft); margin-top: 14px; font-size: 0.95rem; }
+
+      /* Reviews */
+      .rev-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .rev { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 22px; }
+      .stars { color: var(--gold); letter-spacing: 3px; font-size: 1.05rem; margin-bottom: 10px; }
+      .rev p { margin: 0 0 14px; color: var(--ink); }
+      .rev-person { display: flex; align-items: center; gap: 12px; }
+      .rev-person img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; flex: none; border: 2px solid var(--accent-soft); }
+      .rev-person b { display: block; font-size: 0.98rem; }
+      .rev-person span { color: var(--ink-soft); font-weight: 600; font-size: 0.88rem; }
+
+      /* Facebook */
+      .fb-card {
+        border-radius: 24px; padding: 36px; color: #fff;
+        background: linear-gradient(120deg, #0d5fd0, #1877f2 55%, #3b93ff);
+        display: grid; grid-template-columns: auto 1fr auto; gap: 26px; align-items: center;
+        box-shadow: var(--shadow);
+      }
+      .fb-badge { width: 76px; height: 76px; border-radius: 20px; background: rgba(255,255,255,0.16); display: grid; place-items: center; }
+      .fb-badge svg { width: 42px; height: 42px; fill: #fff; }
+      .fb-card h2 { margin: 0 0 6px; font-size: clamp(1.45rem, 3vw, 1.9rem); letter-spacing: -0.01em; }
+      .fb-card p { margin: 0; color: rgba(255,255,255,0.88); max-width: 34rem; }
+      .fb-actions { display: flex; flex-direction: column; gap: 10px; }
+      .btn-fb { background: #fff; color: #0d5fd0; }
+      .btn-fb:hover { background: #eaf3ff; color: #0d5fd0; }
+      .btn-fb-ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.75); }
+      .btn-fb-ghost:hover { background: rgba(255,255,255,0.12); color: #fff; }
+
+      /* Appointment + visit */
+      .book-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 16px; align-items: stretch; }
+      .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 30px; box-shadow: var(--shadow); }
+      .panel h3 { margin: 0 0 4px; font-size: 1.35rem; }
+      .panel .sub { color: var(--ink-soft); margin: 0 0 20px; }
+      form.book { display: grid; gap: 14px; }
+      .field label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 6px; }
+      .field input, .field select, .field textarea {
+        width: 100%; font: inherit; color: var(--ink); background: var(--bg);
+        border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 14px; min-height: 48px;
+      }
+      .field textarea { min-height: 84px; resize: vertical; }
+      .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--teal-bright); outline-offset: 1px; border-color: var(--teal); }
+      .form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      .book-result { display: none; border: 1.5px dashed var(--teal); background: var(--accent-soft); border-radius: 14px; padding: 16px 18px; }
+      .book-result.show { display: block; }
+      .book-result b { display: block; margin-bottom: 4px; }
+      .book-result p { margin: 0 0 12px; color: var(--ink-soft); font-size: 0.95rem; }
+      .book-result .row { display: flex; flex-wrap: wrap; gap: 10px; }
+      .wa-msg { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 0 0 14px; white-space: pre-wrap; word-break: break-word; font-size: 0.95rem; line-height: 1.6; color: var(--ink); }
+      .wa-msg b { display: inline; margin: 0; }
+      .btn-wa { background: #128c7e; color: #fff; }
+      .btn-wa:hover { background: #0e6e62; color: #fff; }
+      .btn-wa-doctor { background: #075e54; color: #fff; }
+      .btn-wa-doctor:hover { background: #054a43; color: #fff; }
+      .wa-note { font-size: 0.88rem; color: var(--ink-soft); margin: 12px 0 0; }
+      .wa-numbers { font-size: 0.94rem; color: var(--ink); margin: 12px 0 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; }
+      .wa-numbers strong { color: var(--teal-deep); white-space: nowrap; }
+      .wa-flow-box { background: var(--accent-soft); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 16px; font-size: 0.94rem; }
+      .wa-flow-box b { color: var(--teal-deep); }
+      .appt-wa { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px; border-top: 1px dashed var(--line); }
+      .visit-list { list-style: none; margin: 0 0 20px; padding: 0; display: grid; gap: 16px; }
+      .visit-list li { display: flex; gap: 12px; align-items: flex-start; }
+      .visit-list .ic { width: 40px; height: 40px; flex: none; border-radius: 11px; background: var(--accent-soft); display: grid; place-items: center; }
+      .visit-list .ic svg { width: 20px; height: 20px; stroke: var(--teal-deep); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .visit-list b { display: block; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-soft); }
+      .visit-list a { font-weight: 700; color: var(--ink); text-decoration: none; font-size: 1.05rem; }
+      .visit-list span { font-weight: 600; }
+      .map-box { border-radius: 16px; overflow: hidden; border: 1px solid var(--line); }
+      .map-box img { width: 100%; height: auto; }
+      .map-credit { font-size: 0.78rem; margin-top: 8px; }
+      .map-credit a { color: var(--ink-soft); }
+
+      /* Footer */
+      footer.site { margin-top: 60px; background: var(--teal-deep); color: #eafaf6; }
+      @media (prefers-color-scheme: dark) { footer.site { background: #0d201d; } }
+      .foot-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 28px; padding: 40px 0 8px; }
+      footer.site h4 { margin: 0 0 10px; font-size: 1rem; color: #fff; }
+      footer.site p, footer.site a { color: #cfe8e2; font-size: 0.95rem; }
+      footer.site a { text-decoration: none; font-weight: 600; }
+      footer.site a:hover { text-decoration: underline; }
+      .foot-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+      .foot-links a { display: inline-flex; align-items: center; min-height: 32px; }
+      .copyright { border-top: 1px solid rgba(255,255,255,0.18); margin-top: 26px; padding: 16px 0 22px; font-size: 0.88rem; color: #b9d9d2; text-align: center; }
+      .foot-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+      .foot-brand img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; background: #fff; flex: none; }
+      .foot-brand h4 { margin: 0; }
+
+      /* ---------- Admin ---------- */
+      .admin-section { padding: 52px 0 8px; }
+      .admin-section[hidden] { display: none; }
+      .admin-head { text-align: center; max-width: 42rem; margin: 0 auto 26px; }
+      .admin-head h2 { font-size: clamp(1.7rem, 3.6vw, 2.3rem); margin: 0 0 8px; letter-spacing: -0.015em; font-weight: 800; }
+      .admin-head h2::after { content: ""; display: block; width: 54px; height: 4px; border-radius: 4px; background: var(--teal-bright); margin: 12px auto 0; }
+      .admin-head p { color: var(--ink-soft); margin: 0; }
+      .admin-badge { display: inline-block; background: var(--accent-soft); color: var(--teal-deep); font-weight: 800; font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 12px; }
+      .admin-card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; box-shadow: var(--shadow); padding: 28px; }
+      .admin-login { max-width: 460px; margin: 0 auto; }
+      .admin-login h3, .admin-card h3 { margin: 0 0 6px; font-size: 1.3rem; }
+      .admin-login .sub, .admin-note { color: var(--ink-soft); font-size: 0.93rem; margin: 0 0 18px; }
+      .admin-topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 18px; }
+      .admin-topbar h3 { margin: 0; margin-right: auto; font-size: 1.3rem; }
+      .admin-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+      .admin-tab { border: 1.5px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-weight: 700; font-size: 0.92rem; padding: 10px 16px; border-radius: 999px; cursor: pointer; min-height: 44px; }
+      .admin-tab.active { background: var(--teal); border-color: var(--teal); color: #fff; }
+      .admin-pane[hidden] { display: none; }
+      .stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
+      .stat { background: var(--surface-2); border-radius: 16px; padding: 18px; }
+      .stat b { display: block; font-size: 2rem; line-height: 1.1; color: var(--teal-deep); }
+      .stat span { font-weight: 700; color: var(--ink-soft); font-size: 0.9rem; }
+      .appt-list { display: grid; gap: 12px; }
+      .appt { border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; display: grid; grid-template-columns: 1fr auto; gap: 10px 16px; align-items: start; background: var(--surface); }
+      .appt b.name { font-size: 1.02rem; }
+      .appt .meta { color: var(--ink-soft); font-size: 0.92rem; display: block; margin-top: 2px; }
+      .status-pill { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; padding: 4px 11px; border-radius: 999px; white-space: nowrap; }
+      .status-new { background: #fdf0d5; color: #7a5200; }
+      .status-confirmed { background: var(--accent-soft); color: var(--teal-deep); }
+      .status-approved { background: #0b7a72; color: #fff; }
+      .status-rejected { background: #b91c1c; color: #fff; }
+      .status-cancelled { background: #fbe3e3; color: #8a1f1f; }
+      .btn-approve { background: #0b7a72; color: #fff; border: none; }
+      .btn-approve:hover { background: #075e57; color: #fff; }
+      .btn-approve:disabled { opacity: 0.5; cursor: default; }
+      .btn-reject { background: #b91c1c; color: #fff; border: none; }
+      .btn-reject:hover { background: #991b1b; color: #fff; }
+      .btn-reject:disabled { opacity: 0.5; cursor: default; }
+      .decision-btns { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+      .decision-btns .btn { min-width: 118px; }
+      .patient-approval { border-radius: 12px; padding: 12px 14px; margin: 0 0 14px; font-weight: 700; font-size: 0.95rem; display: none; align-items: center; gap: 8px; }
+      .patient-approval.show { display: flex; }
+      .patient-approval.pending { background: #fff7db; color: #7a5200; border: 1px solid #f2cd72; }
+      .patient-approval.approved { background: #0b7a72; color: #fff; border: 1px solid #0b7a72; }
+      .patient-approval.rejected { background: #b91c1c; color: #fff; border: 1px solid #b91c1c; }
+      .patient-approval .tick { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: #0b7a72; display: grid; place-items: center; font-weight: 900; flex: none; }
+      .patient-approval.rejected .tick { color: #b91c1c; }
+      .patient-board { margin-top: 22px; border-top: 1px dashed var(--line); padding-top: 18px; }
+      .patient-board h4 { margin: 0 0 4px; font-size: 1.05rem; }
+      .patient-board .sub2 { color: var(--ink-soft); font-size: 0.92rem; margin: 0 0 14px; }
+      .patient-status-list { display: grid; gap: 10px; }
+      .patient-status-row { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; background: var(--bg); }
+      .patient-status-row b { font-size: 0.98rem; }
+      .patient-status-row .meta { color: var(--ink-soft); font-size: 0.88rem; display: block; }
+      .patient-status-row .decision-line { grid-column: 1 / -1; font-weight: 700; font-size: 0.92rem; display: none; }
+      .patient-status-row .decision-line.show { display: block; }
+      .patient-status-row .decision-line.ok { color: var(--teal-deep); }
+      .patient-status-row .decision-line.no { color: #b91c1c; }
+      .approve-overlay, .decision-overlay { position: fixed; inset: 0; background: rgba(6,35,31,0.55); z-index: 100; display: grid; place-items: center; padding: 18px; }
+      .approve-overlay[hidden], .decision-overlay[hidden] { display: none; }
+      .approve-dialog, .decision-dialog { background: var(--surface); color: var(--ink); border-radius: 20px; padding: 26px 24px; max-width: 420px; width: 100%; box-shadow: 0 20px 50px rgba(0,0,0,0.3); text-align: center; }
+      .approve-dialog .big-tick, .decision-dialog .big-icon { width: 62px; height: 62px; border-radius: 50%; background: var(--accent-soft); color: var(--teal-deep); display: grid; place-items: center; font-size: 1.9rem; font-weight: 900; margin: 0 auto 12px; }
+      .decision-dialog .big-icon.reject { background: #fee2e2; color: #b91c1c; }
+      .approve-dialog h3, .decision-dialog h3 { margin: 0 0 6px; font-size: 1.3rem; }
+      .approve-dialog p, .decision-dialog p { margin: 0 0 18px; color: var(--ink-soft); font-size: 0.96rem; }
+      .approve-dialog .row, .decision-dialog .row { display: flex; gap: 10px; }
+      .approve-dialog .row .btn, .decision-dialog .row .btn { flex: 1; }
+      @media (prefers-color-scheme: dark) { .status-new { background: #3a2f10; color: #f2cd72; } .status-cancelled { background: #3d1a1a; color: #f0a3a3; } }
+      .appt-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; }
+      .btn-small { padding: 8px 16px; min-height: 40px; font-size: 0.88rem; }
+      .btn-danger { background: var(--surface); color: #a12626; border: 1.5px solid #d98c8c; }
+      .admin-form { display: grid; gap: 14px; }
+      .admin-svc { border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: grid; grid-template-columns: 110px 1fr; gap: 16px; margin-bottom: 14px; }
+      .admin-svc img { width: 110px; height: 92px; object-fit: cover; border-radius: 12px; }
+      .admin-svc h4 { margin: 0 0 10px; font-size: 1.05rem; }
+      .ba-admin-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 22px; }
+      .ba-admin figure { margin: 0; }
+      .ba-admin img { width: 100%; height: 190px; object-fit: cover; object-position: center 38%; border-radius: 14px; margin-bottom: 10px; }
+      .ba-admin figcaption { font-weight: 700; margin-bottom: 8px; }
+      .rev-admin { border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; display: grid; grid-template-columns: 1fr auto; gap: 6px 14px; margin-bottom: 10px; align-items: start; }
+      .rev-admin p { margin: 2px 0 0; color: var(--ink-soft); font-size: 0.93rem; grid-column: 1 / -1; }
+      .admin-msg { display: none; background: var(--accent-soft); border: 1.5px dashed var(--teal); border-radius: 12px; padding: 12px 16px; font-weight: 600; margin-top: 16px; }
+      .admin-msg.show { display: block; }
+      @media (max-width: 700px) {
+        .stat-grid { grid-template-columns: 1fr; }
+        .admin-svc { grid-template-columns: 1fr; }
+        .admin-svc img { width: 100%; height: 150px; }
+        .ba-admin-grid { grid-template-columns: 1fr; }
+        .appt { grid-template-columns: 1fr; }
+        .admin-card { padding: 20px; }
+      }
+
+      /* Smart Call — phone on mobile, WhatsApp call on computer */
+      .header-call { display: flex; align-items: center; flex: none; }
+      .smart-call-note { display: block; font-size: 0.72rem; line-height: 1.35; color: var(--ink-soft); font-weight: 600; text-align: right; max-width: 230px; }
+      .smart-call-note.center { text-align: center; max-width: none; }
+      .smart-call-note.left { text-align: left; max-width: none; }
+      .smart-call-note strong { color: var(--teal-deep); font-weight: 700; }
+      .mobile-bar-note { grid-column: 1 / -1; font-size: 0.72rem; line-height: 1.3; color: var(--ink-soft); font-weight: 600; text-align: center; margin: -2px 0 0; }
+      @media (min-width: 561px) { .mobile-bar-note { display: none; } }
+
+      /* Mobile call bar */
+      .mobile-bar { display: none; }
+
+      @media (max-width: 900px) {
+        nav.main-nav { display: none; }
+        .hero-grid, .doctor-card, .book-grid { grid-template-columns: 1fr; }
+        .svc-grid, .rev-grid { grid-template-columns: 1fr 1fr; }
+        .quick-strip { grid-template-columns: 1fr; }
+        .fb-card { grid-template-columns: 1fr; text-align: left; padding: 28px 24px; }
+        .fb-actions { flex-direction: row; flex-wrap: wrap; }
+        .foot-grid { grid-template-columns: 1fr; gap: 20px; }
+        .doctor-card img { min-height: 0; max-height: 340px; }
+        .ba img { height: 250px; }
+      }
+      @media (max-width: 560px) {
+        .svc-grid, .rev-grid, .ba-grid, .form-2col { grid-template-columns: 1fr; }
+        .hero { padding-top: 28px; }
+        .hero-dots { top: 12px; right: 12px; bottom: auto; }
+        .brand-sub { display: none; }
+        .brand-name { font-size: 1rem; }
+        .btn-call { padding: 10px 14px; font-size: 0.88rem; }
+        .mobile-bar {
+          display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+          position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+          padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+          background: color-mix(in srgb, var(--surface) 94%, transparent);
+          backdrop-filter: blur(10px); border-top: 1px solid var(--line);
+        }
+        body { padding-bottom: 84px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .btn { transition: none; }
+        .hero-track { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap header-in">
+        <a class="brand" href="#top" aria-label="Update Dental Care — home">
+          <img class="brand-logo" src="assets/img-9374ee42.png" alt="" width="480" height="480" />
+          <span>
+            <span class="brand-name">Update Dental Care</span><br />
+            <span class="brand-sub">Panna Chattor · Rajbari</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Main">
+          <a href="#top">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#book">Book An Appointment</a>
+        </nav>
+        <div class="header-call">
+          <a class="btn btn-call smart-call" href="tel:+8801742011251" data-tel="tel:+8801742011251" data-wa="https://wa.me/8801742011251" aria-label="Call Update Dental Care on 01742-011251 — phone call on mobile, WhatsApp call on computer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span class="call-text smart-call-label">Call Now</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero -->
+      <div class="hero">
+        <div class="wrap">
+          <div class="hero-grid">
+            <div>
+              <h1>Your Smile,<br /><span class="hl">Our Care</span></h1>
+              <p class="hero-bn bn">আপনার হাসি, আমাদের যত্ন</p>
+              <p class="lede">Gentle, modern dental treatment in the heart of Rajbari — from painless root canals to a brighter, straighter smile for the whole family.</p>
+              <div class="hero-cta">
+                <a class="btn btn-primary" href="#book">Book Appointment</a>
+                <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Update%20Dental%20Care%2C%20Panna%20Chattor%2C%20Nannu%20Tower%2C%20Main%20Road%2C%20Rajbari%2C%20Bangladesh" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Get Directions
+                </a>
+              </div>
+            </div>
+            <div class="hero-slider" id="heroSlider" role="region" aria-roledescription="carousel" aria-label="Photos from Update Dental Care">
+              <div class="hero-track" id="heroTrack">
+                <figure class="hero-slide">
+                  <img src="assets/img-39001389.jpg" alt="A happy patient smiling in the dental chair at Update Dental Care" width="500" height="350" />
+                  <figcaption>Happy, healthy smiles</figcaption>
+                </figure>
+                <figure class="hero-slide">
+                  <img src="assets/img-765dbe6e.jpg" alt="Close-up of a patient smiling with bright, white teeth" width="1920" height="1439" loading="lazy" />
+                  <figcaption>Brighter, whiter teeth</figcaption>
+                </figure>
+                <figure class="hero-slide">
+                  <img src="assets/img-f9eb1839.jpg" alt="The modern, clean treatment room at Update Dental Care with a dental chair" width="807" height="450" loading="lazy" />
+                  <figcaption>Modern, clean chamber</figcaption>
+                </figure>
+                <figure class="hero-slide">
+                  <img src="assets/img-0ea29440.jpg" alt="Dentist gently cleaning a patient's teeth during scaling and polishing" width="800" height="532" loading="lazy" />
+                  <figcaption>Gentle, careful treatment</figcaption>
+                </figure>
+              </div>
+              <button class="hero-arrow prev" id="heroPrev" type="button" aria-label="Previous photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              </button>
+              <button class="hero-arrow next" id="heroNext" type="button" aria-label="Next photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+              <div class="hero-dots" id="heroDots" aria-label="Choose photo"></div>
+              <span class="sr-only" id="heroStatus" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="quick-strip">
+            <div class="quick">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><b>Visit us</b><span>Panna Chattor, Nannu Tower</span><small>Rajbari Sadar, Rajbari</small></div>
+            </div>
+            <div class="quick">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><b>Chamber hours</b><span>10:30 AM – 2:00 PM</span><small>Call ahead to book your slot</small></div>
+            </div>
+            <div class="quick">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div><b>Call us</b><a class="smart-call" href="tel:+8801742011251" data-tel="tel:+8801742011251" data-wa="https://wa.me/8801742011251">01742-011251</a><small><a href="tel:+8801861047459">01861-047459</a></small><small class="smart-call-note left" style="margin-top:4px">Phone call — tap to call 01742-011251</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About the doctor -->
+      <section id="about">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>About the Doctor</h2>
+            <p>Experienced, careful treatment — explained in simple words before we begin.</p>
+          </div>
+          <div class="doctor-card">
+            <img src="assets/img-51cb9321.jpg" alt="Dr. Riazul Islam (Riaz) in his white coat at Update Dental Care, Rajbari" width="330" height="515" loading="lazy" />
+            <div class="doctor-body">
+              <h3>Dr. Riazul Islam</h3>
+              <p class="doctor-role">Oral &amp; Dental Surgeon</p>
+              <p class="bn" style="margin-top:-8px">ডাঃ মোঃ রিয়াজুল ইসলাম (রিয়াজ) · বি.ডি.এস (রংপুর মেডিকেল কলেজ)</p>
+              <p>Dr. Riazul Islam is the Oral &amp; Dental Surgeon at Update Dental Care, Rajbari. Every treatment begins with a clear explanation of the problem and the cure, so you know your options before we start.</p>
+              <p>From a child's first check-up to complete smile care for adults, the chamber welcomes patients of all ages.</p>
+              <ul class="doctor-points">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Careful, gentle treatment for all ages</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Clear explanation of problem &amp; cure before treatment</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Dental care tips on our Facebook Page</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Our Services</h2>
+            <p>Complete dental care under one roof, for children and adults. <strong>Tap any service</strong> to see its details and price.</p>
+          </div>
+          <div class="svc-grid" role="group" aria-label="Choose a service to see details and price">
+            <button class="svc" type="button" data-svc="root" aria-expanded="false" aria-controls="svcDetail">
+              <img class="svc-photo" src="assets/img-5509753e.jpg" alt="Dentist performing root canal treatment on a patient" width="640" height="426" loading="lazy" />
+              <span class="svc-body">
+                <h3>Root Canal</h3>
+                <span class="bn-name bn">রুট ক্যানেল</span>
+                <span class="svc-desc">Save a painful, infected tooth with gentle single-visit root canal treatment.</span>
+                <span class="svc-more">See details &amp; price <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+              </span>
+            </button>
+            <button class="svc" type="button" data-svc="scaling" aria-expanded="false" aria-controls="svcDetail">
+              <img class="svc-photo" src="assets/img-0ea29440.jpg" alt="Dentist cleaning a patient's teeth during scaling and polishing" width="800" height="532" loading="lazy" />
+              <span class="svc-body">
+                <h3>Scaling &amp; Polishing</h3>
+                <span class="bn-name bn">স্কেলিং ও পলিশিং</span>
+                <span class="svc-desc">Remove plaque, tartar and stains for fresh breath and healthy gums.</span>
+                <span class="svc-more">See details &amp; price <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+              </span>
+            </button>
+            <button class="svc" type="button" data-svc="whitening" aria-expanded="false" aria-controls="svcDetail">
+              <img class="svc-photo" src="assets/img-5e512fc1.jpg" alt="Happy patient admiring her bright white smile after whitening treatment" width="800" height="533" loading="lazy" />
+              <span class="svc-body">
+                <h3>Teeth Whitening</h3>
+                <span class="bn-name bn">দাঁত সাদা করা</span>
+                <span class="svc-desc">Safe, professional whitening for a visibly brighter smile in one sitting.</span>
+                <span class="svc-more">See details &amp; price <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+              </span>
+            </button>
+            <button class="svc" type="button" data-svc="braces" aria-expanded="false" aria-controls="svcDetail">
+              <img class="svc-photo" src="assets/img-f777be56.jpg" alt="Smiling young patient wearing metal braces" width="800" height="452" loading="lazy" />
+              <span class="svc-body">
+                <h3>Braces</h3>
+                <span class="bn-name bn">ব্রেসেস</span>
+                <span class="svc-desc">Straighten crooked and gapped teeth with planned orthodontic treatment.</span>
+                <span class="svc-more">See details &amp; price <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+              </span>
+            </button>
+            <button class="svc" type="button" data-svc="kids" aria-expanded="false" aria-controls="svcDetail">
+              <img class="svc-photo" src="assets/img-a782e2c0.jpg" alt="Young child happily having a dental check-up" width="533" height="800" loading="lazy" />
+              <span class="svc-body">
+                <h3>Kids Dental Care</h3>
+                <span class="bn-name bn">শিশুদের দাঁতের যত্ন</span>
+                <span class="svc-desc">Friendly, fear-free check-ups, fillings and fluoride care for children.</span>
+                <span class="svc-more">See details &amp; price <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+              </span>
+            </button>
+            <button class="svc" type="button" data-svc="implant" aria-expanded="false" aria-controls="svcDetail">
+              <img class="svc-photo" src="assets/img-ba64edc8.jpg" alt="Dentist holding a dental implant model showing how an implant fits in the jaw" width="800" height="534" loading="lazy" />
+              <span class="svc-body">
+                <h3>Dental Implants</h3>
+                <span class="bn-name bn">ডেন্টাল ইমপ্ল্যান্ট</span>
+                <span class="svc-desc">Permanent, natural-feeling replacement for missing teeth.</span>
+                <span class="svc-more">See details &amp; price <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+              </span>
+            </button>
+          </div>
+
+          <div class="svc-detail" id="svcDetail" hidden>
+            <img id="svcDetailImg" src="assets/img-5509753e.jpg" alt="" width="640" height="426" />
+            <div class="svc-detail-body">
+              <h3 id="svcDetailName">Service details</h3>
+              <p class="bn-name bn" id="svcDetailBn"></p>
+              <p id="svcDetailDesc"></p>
+              <ul class="svc-points" id="svcDetailPoints"></ul>
+              <div class="svc-price">
+                <b>Average price in Bangladesh</b>
+                <span class="price-main" id="svcDetailPrice"></span>
+                <p id="svcDetailPriceNote"></p>
+                <p>These are average market prices, not our final fixed price — your exact cost is confirmed after the doctor checks your teeth. <strong>Call to confirm price:</strong> <a class="smart-call" href="tel:+8801742011251" data-tel="tel:+8801742011251" data-wa="https://wa.me/8801742011251">01742-011251</a> · <a href="tel:+8801861047459">01861-047459</a> <span class="smart-call-note" style="display:block;margin-top:4px;font-size:0.82rem">Phone call — tap to call 01742-011251</span></p>
+              </div>
+              <div class="svc-detail-actions">
+                <a class="btn btn-primary" id="svcBookBtn" href="#book">Book this treatment</a>
+                <a class="btn btn-ghost smart-call" href="tel:+8801742011251" data-tel="tel:+8801742011251" data-wa="https://wa.me/8801742011251"><span class="smart-call-label">Call Now</span></a>
+              </div>
+              <p class="smart-call-note left" style="margin-top:8px">Phone call — tap to call 01742-011251</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Before & After -->
+      <section id="results">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Before &amp; After</h2>
+            <p>See the difference the right treatment can make.</p>
+          </div>
+          <div class="ba-grid">
+            <figure class="ba" style="margin:0">
+              <img src="assets/img-42ba6297.jpg" alt="Close-up of a Bangladeshi woman's face and smile before treatment, showing stained, yellowed teeth" width="1200" height="900" loading="lazy" />
+              <figcaption>Before</figcaption>
+            </figure>
+            <figure class="ba" style="margin:0">
+              <img src="assets/img-38411cdc.jpg" alt="Close-up of the same Bangladeshi woman's face after treatment, smiling with clean, bright white teeth" width="1200" height="900" loading="lazy" />
+              <figcaption>After</figcaption>
+            </figure>
+          </div>
+          <p class="ba-note bn">আপনার হাসিটাও এমন উজ্জ্বল হতে পারে — আজই অ্যাপয়েন্টমেন্ট নিন।</p>
+          <p class="ba-note" style="margin-top:4px;font-size:0.85rem">Sample photos shown in this sketch.</p>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section id="reviews">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Patient Reviews</h2>
+            <p>What our patients say after their visit.</p>
+          </div>
+          <div class="rev-grid">
+            <article class="rev">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“My tooth pain is fully gone after the root canal. The doctor explained everything first — no fear at all.”</p>
+              <div class="rev-person">
+                <img src="assets/img-8b79da58.jpg" alt="Portrait of patient Fatema Khatun" width="400" height="400" loading="lazy" />
+                <div><b>Fatema Khatun</b><span>Root Canal patient · Rajbari Sadar</span></div>
+              </div>
+            </article>
+            <article class="rev">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“Scaling and polishing made my teeth feel brand new. Clean chamber, honest price, very polite behaviour.”</p>
+              <div class="rev-person">
+                <img src="assets/img-b162da0a.jpg" alt="Portrait of patient Md. Ariful Islam" width="400" height="400" loading="lazy" />
+                <div><b>Md. Ariful Islam</b><span>Scaling patient · Rajbari</span></div>
+              </div>
+            </article>
+            <article class="rev">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“My daughter used to fear dentists. Here she finished her filling smiling. Best dental care in Rajbari.”</p>
+              <div class="rev-person">
+                <img src="assets/img-d1aad765.jpg" alt="Portrait of patient Nusrat Jahan" width="400" height="400" loading="lazy" />
+                <div><b>Nusrat Jahan</b><span>Mother of a young patient · Rajbari</span></div>
+              </div>
+            </article>
+          </div>
+          <p class="ba-note">Sample reviews with sample patient names and photos shown in this sketch — real patient reviews can be added from the Facebook Page.</p>
+        </div>
+      </section>
+
+      <!-- Facebook -->
+      <section id="facebook">
+        <div class="wrap">
+          <div class="fb-card">
+            <span class="fb-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
+            </span>
+            <div>
+              <h2>Follow us on Facebook</h2>
+              <p>Our <strong>Update Dental Care</strong> Facebook Page shares dental problem-and-cure posters, everyday care tips and clinic updates from Rajbari.</p>
+            </div>
+            <div class="fb-actions">
+              <a class="btn btn-fb" href="https://www.facebook.com/profile.php?id=61575687780658" target="_blank" rel="noopener">Visit our Page</a>
+              <a class="btn btn-fb-ghost" href="https://www.facebook.com/profile.php?id=61575687780658" target="_blank" rel="noopener">Message us on Facebook</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Book + Visit -->
+      <section id="book">
+        <div class="wrap">
+          <div class="sec-head">
+            <h2>Book an Appointment</h2>
+            <p>Fill in your details, then send your request on WhatsApp to both numbers at the same time — to Admin to confirm, and to the doctor.</p>
+          </div>
+          <div class="book-grid">
+            <div class="panel">
+              <h3>Appointment request</h3>
+              <p class="sub">Your details will be prepared as one WhatsApp message that goes to <strong>both numbers at the same time</strong> — Admin <strong>01734103067</strong> (to confirm) and Dr. Riaz <strong>01742011251</strong>.</p>
+              <form class="book" id="bookForm" novalidate>
+                <div class="form-2col">
+                  <div class="field">
+                    <label for="fName">Your name</label>
+                    <input id="fName" name="name" type="text" autocomplete="name" placeholder="e.g. Rahim Uddin" required />
+                  </div>
+                  <div class="field">
+                    <label for="fPhone">Phone number</label>
+                    <input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required />
+                  </div>
+                </div>
+                <div class="form-2col">
+                  <div class="field">
+                    <label for="fService">Treatment needed</label>
+                    <select id="fService" name="service">
+                      <option>General check-up</option>
+                      <option>Root Canal</option>
+                      <option>Scaling &amp; Polishing</option>
+                      <option>Teeth Whitening</option>
+                      <option>Braces</option>
+                      <option>Kids Dental Care</option>
+                      <option>Dental Implants</option>
+                      <option>Tooth pain / other</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="fDate">Preferred date</label>
+                    <input id="fDate" name="date" type="date" />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="fMsg">Message <span style="color:var(--ink-soft);font-weight:500">(optional)</span></label>
+                  <textarea id="fMsg" name="message" placeholder="Briefly describe your problem…"></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit" style="width:100%">Prepare WhatsApp message</button>
+                <div class="book-result" id="bookResult" role="status" aria-live="polite">
+                  <b>Your appointment message is ready ✔</b>
+                  <p id="bookSummary">Check your details below, then tap the button to send to both numbers at once.</p>
+                  <div class="wa-msg" id="bookWaMsg" aria-label="Appointment message preview"></div>
+                  <div class="patient-approval pending" id="patientApprovalStatus" role="status" aria-live="polite"><span class="tick" id="patientApprovalIcon" aria-hidden="true">⏳</span><span id="patientApprovalText">Waiting for Admin — Admin (Sajeeb Khan) will tap ✓ Approve or ✕ Reject.</span></div>
+                  <div class="row">
+                    <button class="btn btn-wa" id="waSendBothBtn" type="button" style="width:100%">
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px;flex:none"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+                      Send to Both on WhatsApp
+                    </button>
+                  </div>
+                  <p class="wa-numbers">Same message to both numbers: Admin (to confirm) <strong>01734103067</strong> &middot; Dr. Riaz <strong>01742011251</strong></p>
+                  <p class="wa-note">One tap opens <strong>both</strong> WhatsApp chats at the same time, with the same message ready to send in each &mdash; no need to tap twice. <strong>How approval works:</strong> Admin taps <strong>✓ Approve</strong> or <strong>✕ Reject</strong> in Admin → Appointments — a small popup appears to confirm, and your status above automatically turns to <strong>✓ Approved by Admin</strong> (green) or <strong>✕ Rejected by Admin</strong> (red). In the live site with WhatsApp Business, typing “Approve” or “Reject” on WhatsApp will do the same automatically.</p>
+                </div>
+              </form>
+              <div class="patient-board" id="patientBoard" aria-label="Appointment status from Admin">
+                <h4>Appointment status — from Admin</h4>
+                <p class="sub2">Every appointment below is updated by appointment. When Admin taps ✓ Approve or ✕ Reject for any appointment — including bookings already listed here — the same <strong>✓ Approved by Admin</strong> or <strong>✕ Rejected by Admin</strong> status appears here at the same time.</p>
+                <div class="patient-status-list" id="patientStatusList" role="status" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <div class="panel" id="contact">
+              <h3>Visit the chamber</h3>
+              <p class="sub">Find us easily at Panna Chattor.</p>
+              <ul class="visit-list">
+                <li>
+                  <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                  <div><b>Address</b><span>Update Dental Care, Panna Chattor,<br />Nannu Tower, Rajbari</span></div>
+                </li>
+                <li>
+                  <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                  <div><b>Phone</b><a class="smart-call" href="tel:+8801742011251" data-tel="tel:+8801742011251" data-wa="https://wa.me/8801742011251">01742-011251</a><br /><a href="tel:+8801861047459">01861-047459</a><span class="smart-call-note left" style="margin-top:4px">Phone call — tap to call 01742-011251</span></div>
+                </li>
+                <li>
+                  <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                  <div><b>Chamber hours</b><span>10:30 AM – 2:00 PM</span></div>
+                </li>
+                <li>
+                  <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" style="stroke:none"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg></span>
+                  <div><b>WhatsApp for appointments</b><span>One message goes to both numbers at once:<br />Admin (confirm): <a href="https://wa.me/8801734103067" target="_blank" rel="noopener">01734103067</a><br />Doctor: <a href="https://wa.me/8801742011251" target="_blank" rel="noopener">01742011251</a></span></div>
+                </li>
+              </ul>
+              <div class="map-box">
+                <img src="assets/img-ff1f16b0.png" alt="Map showing Update Dental Care at Panna Chattor, Rajbari, near Rajbari Government High School" width="680" height="420" loading="lazy" />
+              </div>
+              <p class="map-credit"><a href="https://www.facebook.com/maps/attribution_terms" target="_blank" rel="noopener">© OpenStreetMap contributors, Map Data Legal Notices</a></p>
+              <a class="btn btn-primary" style="width:100%" href="https://www.google.com/maps/dir/?api=1&amp;destination=Update%20Dental%20Care%2C%20Panna%20Chattor%2C%20Nannu%20Tower%2C%20Main%20Road%2C%20Rajbari%2C%20Bangladesh" target="_blank" rel="noopener">Open in Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Admin (real Supabase Auth login) -->
+    <section id="admin" class="admin-section" hidden aria-label="Admin panel">
+      <div class="wrap">
+        <div class="admin-head">
+          <span class="admin-badge">Admin · Secure login</span>
+          <h2>Admin Panel</h2>
+          <p>Admin: <strong>Sajeeb Khan</strong> · sksajeebkhan003@gmail.com<br />Only for the clinic team. Sign in with your real Supabase admin account — Approve / Reject decisions are saved in Supabase.</p>
+        </div>
+
+        <!-- 1) Admin login -->
+        <div class="admin-card admin-login" id="adminLoginCard">
+          <h3>Admin Login</h3>
+          <p class="sub">Admin account for <strong>Sajeeb Khan</strong>. Sign in with your Supabase admin email and password. The password is never stored on this page.</p>
+          <form class="admin-form" id="adminLoginForm">
+            <div class="field">
+              <label for="adminEmail">Admin email</label>
+              <input id="adminEmail" type="email" autocomplete="username" value="sksajeebkhan003@gmail.com" required />
+            </div>
+            <div class="field">
+              <label for="adminPass">Password</label>
+              <input id="adminPass" type="password" autocomplete="current-password" placeholder="••••••••" value="" required />
+              <p style="margin:6px 0 0;font-size:0.88rem;color:var(--ink-soft)">Use the password you set for this admin account in Supabase. Never share it in chat.</p>
+            </div>
+            <p id="adminLoginError" role="alert" hidden style="margin:0;color:#b42318;font-weight:700"></p>
+            <button class="btn btn-primary" type="submit" id="adminLoginBtn" style="width:100%">Login to Admin Panel</button>
+          </form>
+        </div>
+
+        <!-- Admin panel -->
+        <div id="adminPanel" hidden>
+          <div class="admin-topbar">
+            <h3>Welcome, Sajeeb Khan</h3>
+            <span style="color:var(--ink-soft);font-weight:600;font-size:0.92rem">Admin · sksajeebkhan003@gmail.com</span>
+            <button class="btn btn-ghost btn-small" type="button" id="adminLogout">Logout</button>
+          </div>
+          <div class="admin-tabs" role="tablist" aria-label="Admin sections">
+            <button class="admin-tab active" type="button" data-tab="dashboard" role="tab" aria-selected="true">Dashboard</button>
+            <button class="admin-tab" type="button" data-tab="appointments" role="tab" aria-selected="false">Appointments</button>
+            <button class="admin-tab" type="button" data-tab="services" role="tab" aria-selected="false">Services</button>
+            <button class="admin-tab" type="button" data-tab="media" role="tab" aria-selected="false">Photos &amp; Reviews</button>
+            <button class="admin-tab" type="button" data-tab="settings" role="tab" aria-selected="false">Clinic Settings</button>
+          </div>
+
+          <!-- 2) Dashboard -->
+          <div class="admin-pane" id="pane-dashboard" role="tabpanel">
+            <div class="admin-card">
+              <h3>Dashboard</h3>
+              <p class="admin-note">Signed in as <strong>Sajeeb Khan</strong> (sksajeebkhan003@gmail.com) — Admin, signed in with Supabase Auth. Your password is never stored on this page.<br />Numbers below count the appointments in the Admin list, including real bookings from Supabase.</p>
+              <div class="stat-grid">
+                <div class="stat"><b id="statToday">0</b><span>Today's appointments</span></div>
+                <div class="stat"><b id="statTotal">0</b><span>Total bookings</span></div>
+                <div class="stat"><b id="statNew">0</b><span>New requests</span></div>
+              </div>
+              <h4 style="margin:0 0 12px">Today at the chamber</h4>
+              <div class="appt-list" id="todayList"></div>
+            </div>
+          </div>
+
+          <!-- 3) Appointments -->
+          <div class="admin-pane" id="pane-appointments" role="tabpanel" hidden>
+            <div class="admin-card">
+              <h3>Appointments</h3>
+              <p class="admin-note">For each request, tap <strong>✓ Approve</strong> or <strong>✕ Reject</strong> side by side. Approve opens an Approve popup — confirm it and the status turns to <strong>✓ Approved by Admin</strong> (green tick). Reject opens a Reject popup — confirm it and the status turns to <strong>✕ Rejected by Admin</strong> (red cross). The same status also appears in the patient’s appointment message area above. You can also call the patient or send on WhatsApp.</p>
+              <div class="wa-flow-box">
+                <b>WhatsApp + Approve / Reject flow:</b><br />
+                1. Patient submits the Book Appointment form — it also appears here as a new request.<br />
+                2. One tap on <strong>“Send to Both on WhatsApp”</strong> sends the same message to <strong>both numbers at the same time</strong> — <strong>Admin WhatsApp 01734103067</strong> (Sajeeb Khan) and <strong>Dr. Riaz WhatsApp 01742011251</strong>.<br />
+                3. Admin taps <strong>✓ Approve</strong> or <strong>✕ Reject</strong> → popup → status automatically becomes <strong>Approved by Admin</strong> or <strong>Rejected by Admin</strong> everywhere.<br />
+                <span style="color:var(--ink-soft)">In this sketch, one tap opens both WhatsApp chats with the message ready to send in each. In the live site with WhatsApp Business, it will auto-send to both numbers at once, and typing “Approve” / “Reject” on WhatsApp will update the status automatically.</span>
+              </div>
+              <div class="appt-list" id="apptList"></div>
+              <div class="admin-msg" id="apptMsg" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- 4) Services editor -->
+          <div class="admin-pane" id="pane-services" role="tabpanel" hidden>
+            <div class="admin-card">
+              <h3>Services Editor</h3>
+              <p class="admin-note">Change a service's price, details or photo. “Preview change” updates the Services section on this page for this visit only — the live admin will save it for every visitor.</p>
+              <div id="svcEditorList"></div>
+              <div class="admin-msg" id="svcMsg" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- 5) Photos & Reviews -->
+          <div class="admin-pane" id="pane-media" role="tabpanel" hidden>
+            <div class="admin-card">
+              <h3>Before &amp; After Photos</h3>
+              <p class="admin-note">Pick a new photo to preview it in the Before &amp; After section on this page. The live admin will save the photo for every visitor.</p>
+              <div class="ba-admin-grid">
+                <div class="ba-admin">
+                  <figure>
+                    <img id="adminBaBefore" src="assets/img-42ba6297.jpg" alt="Current Before photo preview" width="1200" height="900" loading="lazy" />
+                    <figcaption>Before photo</figcaption>
+                  </figure>
+                  <div class="field">
+                    <label for="baBeforeFile">Change Before photo</label>
+                    <input id="baBeforeFile" type="file" accept="image/*" />
+                  </div>
+                </div>
+                <div class="ba-admin">
+                  <figure>
+                    <img id="adminBaAfter" src="assets/img-38411cdc.jpg" alt="Current After photo preview" width="1200" height="900" loading="lazy" />
+                    <figcaption>After photo</figcaption>
+                  </figure>
+                  <div class="field">
+                    <label for="baAfterFile">Change After photo</label>
+                    <input id="baAfterFile" type="file" accept="image/*" />
+                  </div>
+                </div>
+              </div>
+              <h3>Patient Reviews</h3>
+              <p class="admin-note">Remove a review, or add a new one — a new review also appears in the Patient Reviews section on this page for this visit.</p>
+              <div id="revAdminList"></div>
+              <form class="admin-form" id="addReviewForm" style="margin-top:18px">
+                <div class="form-2col">
+                  <div class="field">
+                    <label for="revName">Patient name</label>
+                    <input id="revName" type="text" placeholder="e.g. Sharmin Akter" required />
+                  </div>
+                  <div class="field">
+                    <label for="revTreat">Treatment</label>
+                    <input id="revTreat" type="text" placeholder="e.g. Teeth Whitening · Rajbari" required />
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="revText">Review text</label>
+                  <textarea id="revText" placeholder="What did the patient say?" required></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit">Add review (preview)</button>
+              </form>
+              <div class="admin-msg" id="mediaMsg" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- 6) Clinic settings -->
+          <div class="admin-pane" id="pane-settings" role="tabpanel" hidden>
+            <div class="admin-card">
+              <h3>Clinic Settings</h3>
+              <p class="admin-note">Change the clinic's phone numbers, address, chamber hours and Facebook link. “Preview change” updates the contact details on this page for this visit only.</p>
+              <form class="admin-form" id="settingsForm">
+                <div class="form-2col">
+                  <div class="field">
+                    <label for="setPhone1">Phone 1</label>
+                    <input id="setPhone1" type="tel" value="01742-011251" required />
+                  </div>
+                  <div class="field">
+                    <label for="setPhone2">Phone 2</label>
+                    <input id="setPhone2" type="tel" value="01861-047459" />
+                  </div>
+                </div>
+                <div class="form-2col">
+                  <div class="field">
+                    <label for="setWaAdmin">Admin WhatsApp — to confirm appointments</label>
+                    <input id="setWaAdmin" type="tel" value="01734103067" />
+                  </div>
+                  <div class="field">
+                    <label for="setWaDoctor">Doctor WhatsApp — Dr. Riaz</label>
+                    <input id="setWaDoctor" type="tel" value="01742011251" />
+                  </div>
+                </div>
+                <p class="admin-note" style="margin:0">Every new website appointment is sent to <strong>both numbers at the same time</strong> — Admin WhatsApp <strong>01734103067</strong> for confirmation and Doctor WhatsApp <strong>01742011251</strong>. In this sketch one tap opens both chats; in the live site with WhatsApp Business it will auto-send to both at once.</p>
+                <div class="field">
+                  <label for="setAddress">Address</label>
+                  <input id="setAddress" type="text" value="Panna Chattor, Nannu Tower, Rajbari" required />
+                </div>
+                <div class="field">
+                  <label for="setHours">Chamber hours</label>
+                  <input id="setHours" type="text" value="10:30 AM – 2:00 PM" required />
+                </div>
+                <div class="field">
+                  <label for="setFb">Facebook Page link</label>
+                  <input id="setFb" type="url" value="https://www.facebook.com/profile.php?id=61575687780658" required />
+                </div>
+                <button class="btn btn-primary" type="submit">Preview change</button>
+              </form>
+              <div class="admin-msg" id="settingsMsg" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <div class="foot-brand">
+              <img src="assets/img-9374ee42.png" alt="Update Dental Care Rajbari logo — white tooth on blue" width="480" height="480" loading="lazy" />
+              <h4>Update Dental Care</h4>
+            </div>
+            <p>Your Smile, Our Care — <span class="bn">আপনার হাসি, আমাদের যত্ন</span>.<br />Gentle, honest dental treatment in Rajbari.</p>
+          </div>
+          <div>
+            <h4>Visit us</h4>
+            <p>Panna Chattor, Nannu Tower,<br />Rajbari, Bangladesh<br />Chamber hours: 10:30 AM – 2:00 PM</p>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <ul class="foot-links">
+              <li><a class="smart-call" href="tel:+8801742011251" data-tel="tel:+8801742011251" data-wa="https://wa.me/8801742011251">01742-011251</a></li>
+              <li><a href="tel:+8801861047459">01861-047459</a></li>
+              <li><span style="font-size:0.82rem;color:#b9d9d2">Mobile — phone call · Computer — WhatsApp call</span></li>
+              <li><a href="https://www.facebook.com/profile.php?id=61575687780658" target="_blank" rel="noopener">Facebook Page — Update Dental Care</a></li>
+              <li><a href="#admin" id="adminOpenLink">Admin</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="copyright">© 2026 Update Dental Care · All rights reserved</p>
+      </div>
+    </footer>
+
+    <!-- Approve / Reject popup -->
+    <div class="decision-overlay" id="decisionModal" hidden role="dialog" aria-modal="true" aria-labelledby="decisionTitle">
+      <div class="decision-dialog">
+        <div class="big-icon" id="decisionIcon" aria-hidden="true">✓</div>
+        <h3 id="decisionTitle">Approve this appointment?</h3>
+        <p id="decisionText">Confirm to approve this appointment.</p>
+        <div class="row">
+          <button class="btn btn-ghost" type="button" id="decisionCancel">Not now</button>
+          <button class="btn btn-approve" type="button" id="decisionConfirm">✓ Approve</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-bar" aria-hidden="false">
+      <a class="btn btn-primary smart-call" href="tel:+8801742011251" data-tel="tel:+8801742011251" data-wa="https://wa.me/8801742011251"><span class="smart-call-label">Call Now</span></a>
+      <a class="btn btn-ghost" href="#book">Book Appointment</a>
+    </div>
+
+    <!-- Supabase (live database) — paste the publishable key below to connect.
+         Supabase project: https://zkwpatqxpzknabtoqipc.supabase.co
+         In Supabase: Settings > API Keys > copy the PUBLISHABLE key (starts sb_publishable_)
+         and replace PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE with it.
+         NEVER put the secret key (sb_secret_...) here — Supabase blocks secret keys in browsers.
+         Until the key is pasted, services use the in-page average prices and bookings
+         are WhatsApp-only (the form still works). -->
+    <script>
+      window.UDC_SUPABASE = {
+        url: 'https://zkwpatqxpzknabtoqipc.supabase.co',
+        publishableKey: 'PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE',
+        configured: function () {
+          return !!(this.publishableKey && this.publishableKey.indexOf('PASTE_') !== 0 && this.publishableKey.indexOf('sb_publishable_') === 0);
+        }
+      };
+      window.__udcDbIds = {}; /* local booking id -> Supabase appointment uuid */
+      /* --- Real Admin login (Supabase Auth) ---
+         The access token lives in sessionStorage ONLY: it is cleared when the
+         browser tab closes, and it is never written to localStorage, a cookie,
+         or this file. The password is never stored anywhere on this page. */
+      var UDC_ADMIN_SESSION_KEY = 'udc_admin_session';
+      window.__udcAdminSession = null;
+      function udcReadAdminSession() {
+        try { var raw = sessionStorage.getItem(UDC_ADMIN_SESSION_KEY); if (!raw) return null; var v = JSON.parse(raw); return (v && v.access_token) ? v : null; } catch (e) { return null; }
+      }
+      window.__udcAdminSession = udcReadAdminSession();
+      window.udcAdminToken = function () { return window.__udcAdminSession ? window.__udcAdminSession.access_token : null; };
+      window.udcIsAdminLoggedIn = function () { return !!window.udcAdminToken(); };
+      window.udcAdminLogout = function () {
+        window.__udcAdminSession = null;
+        try { sessionStorage.removeItem(UDC_ADMIN_SESSION_KEY); } catch (e) {}
+      };
+      /* Sign in with Supabase Auth (GoTrue password grant). Returns
+         { ok, status, data, error }. On success stores { access_token, user }
+         in sessionStorage only. No password is ever stored. */
+      window.udcAdminLogin = function (email, password) {
+        var cfg = window.UDC_SUPABASE;
+        if (!cfg.configured()) return Promise.resolve({ ok: false, status: 0, error: 'Supabase publishable key not set yet' });
+        return fetch(cfg.url + '/auth/v1/token?grant_type=password', {
+          method: 'POST',
+          headers: { apikey: cfg.publishableKey, 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ email: email, password: password })
+        }).then(function (res) {
+          return res.text().then(function (txt) {
+            var data = null; try { data = txt ? JSON.parse(txt) : null; } catch (e) { data = txt; }
+            if (!res.ok || !data || !data.access_token) {
+              var msg = (data && (data.msg || data.message || data.error_description)) || 'Login failed — please check your email and password.';
+              return { ok: false, status: res.status, data: data, error: msg };
+            }
+            window.__udcAdminSession = { access_token: data.access_token, user: data.user || null, expires_at: data.expires_at || null };
+            try { sessionStorage.setItem(UDC_ADMIN_SESSION_KEY, JSON.stringify(window.__udcAdminSession)); } catch (e) {}
+            return { ok: true, status: res.status, data: data, error: null };
+          });
+        }).catch(function (err) { return { ok: false, status: 0, error: String(err && err.message || err) }; });
+      };
+      /* Supabase REST call. The publishable key is NOT a JWT, so it goes ONLY in the
+         apikey header — never as Authorization: Bearer. When the Admin is logged in,
+         the Supabase Auth access token (a real JWT) IS sent as Authorization: Bearer,
+         which is what lets RLS allow the Admin to UPDATE appointments. When nobody
+         is logged in, no Authorization header is sent and the call runs as anon. */
+      window.udcSupabaseRequest = function (path, method, body) {
+        var cfg = window.UDC_SUPABASE;
+        if (!cfg.configured()) return Promise.resolve({ ok: false, status: 0, error: 'Supabase publishable key not set yet' });
+        var opts = { method: method || 'GET', headers: { apikey: cfg.publishableKey, 'Content-Type': 'application/json', Accept: 'application/json' } };
+        var _tok = window.udcAdminToken ? window.udcAdminToken() : null;
+        if (_tok) opts.headers.Authorization = 'Bearer ' + _tok;
+        if (body) { opts.body = JSON.stringify(body); opts.headers.Prefer = 'return=representation'; }
+        return fetch(cfg.url + path, opts).then(function (res) {
+          return res.text().then(function (txt) {
+            var data = null; try { data = txt ? JSON.parse(txt) : null; } catch (e) { data = txt; }
+            return { ok: res.ok, status: res.status, data: data, error: res.ok ? null : (data && data.message ? data.message : 'Supabase request failed') };
+          });
+        }).catch(function (err) { return { ok: false, status: 0, error: String(err && err.message || err) }; });
+      };
+      /* Save a booking to public.appointments. Returns a promise; does not block WhatsApp. */
+      window.udcSaveAppointment = function (appt) {
+        var summary = document.getElementById('bookSummary');
+        return window.udcSupabaseRequest('/rest/v1/appointments', 'POST', {
+          patient_name: appt.patient_name, phone: appt.phone, treatment: appt.treatment,
+          preferred_date: appt.preferred_date || null, preferred_time: appt.preferred_time || null,
+          message: appt.message || '', status: 'pending'
+        }).then(function (r) {
+          if (r.ok && r.data && r.data[0] && r.data[0].id) {
+            window.__udcDbIds[appt.localId] = r.data[0].id;
+            if (summary) summary.textContent += ' Saved in our system \u2714';
+            document.dispatchEvent(new CustomEvent('udc-appointment-saved', { detail: { localId: appt.localId, dbId: r.data[0].id } }));
+          } else if (summary) {
+            summary.textContent += ' (Not saved online yet \u2014 please also send on WhatsApp.)';
+          }
+          return r;
+        });
+      };
+      function udcServiceKey(name) {
+        var n = (name || '').toLowerCase();
+        if (n.indexOf('root') !== -1) return 'root';
+        if (n.indexOf('scaling') !== -1) return 'scaling';
+        if (n.indexOf('whiten') !== -1) return 'whitening';
+        if (n.indexOf('brace') !== -1 || n.indexOf('orthodont') !== -1) return 'braces';
+        if (n.indexOf('kids') !== -1 || n.indexOf('child') !== -1) return 'kids';
+        if (n.indexOf('implant') !== -1) return 'implant';
+        return null;
+      }
+      function udcMoney(n) { return '\u09f3' + Number(n).toLocaleString('en-US'); }
+      /* Load service prices from public.services. Falls back to the in-page average
+         prices if Supabase is unreachable — nothing on the page breaks. */
+      window.udcLoadServices = function () {
+        return window.udcSupabaseRequest('/rest/v1/services?select=name_en,name_bn,description,price_from,price_range&order=name_en').then(function (r) {
+          if (!r.ok || !r.data) return r;
+          r.data.forEach(function (row) {
+            var key = udcServiceKey(row.name_en); if (!key) return;
+            var patch = {};
+            if (row.price_from != null) patch.price = 'Starting from ' + udcMoney(row.price_from);
+            if (row.price_range) patch.priceNote = 'Average range in Bangladesh: ' + row.price_range + '.';
+            if (row.description) patch.desc = row.description;
+            if (row.name_bn) patch.bn = row.name_bn;
+            if (window.__udcUpdateService) window.__udcUpdateService(key, patch);
+            if (window.__udcUpdateSvcEditor && patch.price) window.__udcUpdateSvcEditor(key, patch.price, patch.desc);
+          });
+          return r;
+        });
+      };
+      /* Load real bookings from public.appointments into the Admin list. */
+      window.udcLoadAppointments = function () {
+        return window.udcSupabaseRequest('/rest/v1/appointments?select=id,patient_name,phone,treatment,preferred_date,preferred_time,message,status,created_at&order=created_at.desc&limit=50').then(function (r) {
+          if (!r.ok || !r.data) return r;
+          r.data.forEach(function (row) {
+            if (window.__udcAddAdminAppointment) window.__udcAddAdminAppointment({
+              id: row.id, name: row.patient_name, phone: row.phone, service: row.treatment,
+              when: (row.preferred_date || 'No date') + (row.preferred_time ? ' \u00b7 ' + row.preferred_time : ''),
+              today: false, status: row.status === 'pending' ? 'New' : row.status
+            });
+          });
+          return r;
+        });
+      };
+      /* Approve / Reject in Supabase. This only works when the Admin is logged in:
+         the request carries the Admin's Auth token, and RLS allows authenticated
+         users to UPDATE appointments. Anon users cannot UPDATE (401/403) — that is
+         deliberate, so no visitor can approve or reject a booking. */
+      window.udcUpdateAppointmentStatus = function (dbId, status) {
+        if (!window.udcIsAdminLoggedIn || !window.udcIsAdminLoggedIn()) return Promise.resolve({ ok: false, status: 401, error: 'Admin login required — please log in to the Admin panel first.' });
+        return window.udcSupabaseRequest('/rest/v1/appointments?id=eq.' + encodeURIComponent(dbId), 'PATCH', { status: status });
+      };
+      document.addEventListener('DOMContentLoaded', function () {
+        if (!window.UDC_SUPABASE.configured()) { console.warn('Update Dental Care: Supabase publishable key not set yet — services and bookings use the in-page fallback. Paste the publishable key in window.UDC_SUPABASE to connect.'); return; }
+        window.udcLoadServices();
+        window.udcLoadAppointments();
+      });
+    </script>
+    <script>
+      (function () {
+        var form = document.getElementById('bookForm');
+        var result = document.getElementById('bookResult');
+        var summary = document.getElementById('bookSummary');
+        var waMsg = document.getElementById('bookWaMsg');
+        var waSendBothBtn = document.getElementById('waSendBothBtn');
+        var ADMIN_WA = '8801734103067'; /* 01734103067 */
+        var DOCTOR_WA = '8801742011251'; /* 01742011251 */
+        var lastWaUrlAdmin = '';
+        var lastWaUrlDoctor = '';
+        var patientBox = document.getElementById('patientApprovalStatus');
+        var patientText = document.getElementById('patientApprovalText');
+        var patientIcon = document.getElementById('patientApprovalIcon');
+        window.__lastPatientName = '';
+        function setPatientStatus(kind, name) {
+          if (!patientBox) return;
+          patientBox.classList.add('show');
+          patientBox.classList.remove('pending', 'approved', 'rejected');
+          if (kind === 'Approved by Admin') {
+            patientBox.classList.add('approved');
+            if (patientIcon) patientIcon.textContent = '✓';
+            if (patientText) patientText.textContent = '✓ Approved by Admin — Sajeeb Khan approved' + (name ? ' ' + name + '’s' : ' your') + ' appointment. Please come at chamber hours 10:30 AM – 2:00 PM.';
+          } else if (kind === 'Rejected by Admin') {
+            patientBox.classList.add('rejected');
+            if (patientIcon) patientIcon.textContent = '✕';
+            if (patientText) patientText.textContent = '✕ Rejected by Admin — Sajeeb Khan could not approve' + (name ? ' ' + name + '’s' : ' this') + ' appointment. Please call 01742-011251 to choose another time.';
+          } else {
+            patientBox.classList.add('pending');
+            if (patientIcon) patientIcon.textContent = '⏳';
+            if (patientText) patientText.textContent = 'Waiting for Admin — Admin (Sajeeb Khan) will tap ✓ Approve or ✕ Reject.';
+          }
+        }
+        window.__setPatientStatus = setPatientStatus;
+        /* Per-appointment status board: keyed by appointment id, never by "last submitted name" */
+        var boardList = document.getElementById('patientStatusList');
+        var boardData = {}; /* id -> appointment */
+        var boardOrder = [];
+        function boardStatusClass(status) {
+          if (status === 'Approved by Admin') return 'status-approved';
+          if (status === 'Rejected by Admin') return 'status-rejected';
+          if (status === 'Cancelled') return 'status-cancelled';
+          if (status === 'Confirmed') return 'status-confirmed';
+          return 'status-new';
+        }
+        function boardStatusLabel(status) {
+          if (status === 'Approved by Admin') return '✓ Approved by Admin';
+          if (status === 'Rejected by Admin') return '✕ Rejected by Admin';
+          return status || 'New';
+        }
+        function renderPatientBoard() {
+          if (!boardList) return;
+          boardList.innerHTML = '';
+          if (!boardOrder.length) {
+            boardList.innerHTML = '<p class="sub2" style="margin:0">No appointments yet — submit the form above and your appointment will appear here.</p>';
+            return;
+          }
+          boardOrder.forEach(function (id) {
+            var a = boardData[id]; if (!a) return;
+            var row = document.createElement('div');
+            row.className = 'patient-status-row';
+            row.setAttribute('data-appt-id', id);
+            var left = document.createElement('div');
+            var b = document.createElement('b'); b.textContent = a.name;
+            var meta = document.createElement('span'); meta.className = 'meta';
+            meta.textContent = (a.service || '') + (a.when ? ' · ' + a.when : '') + (a.phone ? ' · ' + a.phone : '');
+            left.appendChild(b); left.appendChild(meta);
+            var pill = document.createElement('span');
+            pill.className = 'status-pill ' + boardStatusClass(a.status);
+            pill.textContent = boardStatusLabel(a.status);
+            var line = document.createElement('span');
+            line.className = 'decision-line';
+            if (a.status === 'Approved by Admin') {
+              line.classList.add('show', 'ok');
+              line.textContent = '✓ Approved by Admin — Sajeeb Khan approved this appointment. Please come at chamber hours 10:30 AM – 2:00 PM.';
+            } else if (a.status === 'Rejected by Admin') {
+              line.classList.add('show', 'no');
+              line.textContent = '✕ Rejected by Admin — Sajeeb Khan could not approve this appointment. Please call 01742-011251 to choose another time.';
+            }
+            row.appendChild(left); row.appendChild(pill); row.appendChild(line);
+            boardList.appendChild(row);
+          });
+        }
+        function upsertBoardAppt(a) {
+          if (!a || !a.id) return;
+          if (!boardData[a.id]) boardOrder.unshift(a.id);
+          boardData[a.id] = { id: a.id, name: a.name, phone: a.phone, service: a.service, when: a.when, status: a.status || 'New' };
+          renderPatientBoard();
+        }
+        window.__upsertPatientBoard = upsertBoardAppt;
+        document.addEventListener('appointments-sync', function (ev) {
+          var list = (ev.detail && ev.detail.appointments) || [];
+          /* Rebuild from Admin's full list so sample / pre-existing appointments sync too */
+          boardData = {}; boardOrder = [];
+          list.forEach(function (a) { if (a && a.id) { boardOrder.push(a.id); boardData[a.id] = { id: a.id, name: a.name, phone: a.phone, service: a.service, when: a.when, status: a.status || 'New' }; } });
+          renderPatientBoard();
+        });
+        document.addEventListener('appointment-decision', function (ev) {
+          var d = ev.detail || {};
+          if (!d.id && !d.name) return;
+          /* Update by appointment id — applies to ANY appointment, including sample ones,
+             not only the last booking submitted on this page. */
+          if (d.id && boardData[d.id]) {
+            boardData[d.id].status = d.status;
+            renderPatientBoard();
+          } else if (d.id) {
+            upsertBoardAppt(d);
+          }
+          /* The banner in the appointment message area always follows the latest decision,
+             whichever appointment it belongs to. */
+          setPatientStatus(d.status, d.name);
+          if (patientBox) patientBox.setAttribute('data-appt-id', d.id || '');
+        });
+        renderPatientBoard();
+        if (waSendBothBtn) {
+          waSendBothBtn.addEventListener('click', function () {
+            if (!lastWaUrlAdmin || !lastWaUrlDoctor) return;
+            /* One tap opens both WhatsApp chats at the same time, same message in each */
+            window.open(lastWaUrlAdmin, '_blank', 'noopener');
+            window.open(lastWaUrlDoctor, '_blank', 'noopener');
+          });
+        }
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('fName').value.trim();
+          var phone = document.getElementById('fPhone').value.trim();
+          var service = document.getElementById('fService').value;
+          var date = document.getElementById('fDate').value;
+          var extra = document.getElementById('fMsg').value.trim();
+          if (!name || !phone) {
+            result.classList.add('show');
+            summary.textContent = 'Please add your name and phone number so we can book your serial.';
+            if (waMsg) waMsg.textContent = '';
+            lastWaUrlAdmin = '';
+            lastWaUrlDoctor = '';
+            return;
+          }
+          var dateText = 'Not selected — please confirm a date';
+          if (date) {
+            var d = new Date(date + 'T00:00:00');
+            dateText = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+          }
+          var lines = [
+            'New Appointment — Update Dental Care, Rajbari',
+            '',
+            'Patient name: ' + name,
+            'Phone: ' + phone,
+            'Treatment: ' + service,
+            'Preferred date: ' + dateText,
+            'Chamber hours: 10:30 AM – 2:00 PM'
+          ];
+          if (extra) lines.push('Message: ' + extra);
+          lines.push('');
+          lines.push('Please confirm my appointment. Thank you.');
+          var msgText = lines.join('\n');
+          if (waMsg) waMsg.textContent = msgText;
+          var encoded = encodeURIComponent(msgText);
+          lastWaUrlAdmin = 'https://wa.me/' + ADMIN_WA + '?text=' + encoded;
+          lastWaUrlDoctor = 'https://wa.me/' + DOCTOR_WA + '?text=' + encoded;
+          summary.textContent = 'For ' + name + ' · ' + service + ' · ' + dateText + '. One tap sends this same message to both at the same time — Admin (01734103067) to confirm, and Dr. Riaz (01742011251).';
+          window.__lastPatientName = name;
+          var bookingId = 'booking-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8);
+          window.__lastBookingId = bookingId;
+          if (patientBox) patientBox.setAttribute('data-appt-id', bookingId);
+          setPatientStatus('pending', name);
+          if (window.__upsertPatientBoard) window.__upsertPatientBoard({ id: bookingId, name: name, phone: phone, service: service, when: dateText, status: 'New' });
+          document.dispatchEvent(new CustomEvent('patient-booking', { detail: { id: bookingId, name: name, phone: phone, service: service, when: dateText, today: true } }));
+          /* Save this booking to Supabase (public.appointments) — does not block WhatsApp. */
+          if (window.udcSaveAppointment) {
+            window.udcSaveAppointment({ localId: bookingId, patient_name: name, phone: phone, treatment: service, preferred_date: date || null, preferred_time: null, message: extra || '', status: 'pending' });
+          }
+          result.classList.add('show');
+          result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      })();
+
+      (function () {
+        var SERVICES = {
+          root: {
+            name: 'Root Canal',
+            bn: 'রুট ক্যানেল',
+            img: 'assets/img-5509753e.jpg',
+            imgAlt: 'Dentist performing root canal treatment on a patient',
+            book: 'Root Canal',
+            price: 'Starting from ৳3,000',
+            priceNote: 'Average range in Bangladesh: ৳3,000 – ৳8,000 per tooth, depending on which tooth and how bad the infection is.',
+            desc: 'When a tooth is deeply decayed or infected, the nerve inside starts causing severe pain. Root canal treatment removes the infection from inside the tooth and seals it — so the pain stops and your natural tooth is saved instead of pulled out.',
+            points: [
+              'Stops severe tooth pain and sensitivity',
+              'Saves your natural tooth — no extraction',
+              'Gentle treatment, explained step by step before we begin'
+            ]
+          },
+          scaling: {
+            name: 'Scaling & Polishing',
+            bn: 'স্কেলিং ও পলিশিং',
+            img: 'assets/img-0ea29440.jpg',
+            imgAlt: 'Dentist cleaning a patient\u2019s teeth during scaling and polishing',
+            book: 'Scaling & Polishing',
+            price: 'Starting from ৳1,000',
+            priceNote: 'Average range in Bangladesh: ৳1,000 – ৳2,500 for a full-mouth scaling and polishing session.',
+            desc: 'Plaque and hard tartar build up on teeth over time and cannot be removed by brushing alone. Scaling removes this buildup from the teeth and gum line, and polishing smooths the surface — leaving your mouth clean, fresh and healthy.',
+            points: [
+              'Removes tartar buildup and surface stains',
+              'Helps prevent gum disease and bad breath',
+              'Recommended once or twice a year for healthy gums'
+            ]
+          },
+          whitening: {
+            name: 'Teeth Whitening',
+            bn: 'দাঁত সাদা করা',
+            img: 'assets/img-5e512fc1.jpg',
+            imgAlt: 'Happy patient admiring her bright white smile after whitening treatment',
+            book: 'Teeth Whitening',
+            price: 'Starting from ৳8,000',
+            priceNote: 'Average range in Bangladesh: ৳8,000 – ৳15,000 for a professional whitening session.',
+            desc: 'Tea, coffee and everyday food slowly dull the colour of your teeth. Professional whitening at the chamber safely lifts these stains and brightens your smile — a simple way to look fresher for weddings, events and photos.',
+            points: [
+              'Visibly brighter smile in one sitting',
+              'Safe, professional treatment — not home bleach',
+              'Great before weddings, events and special photos'
+            ]
+          },
+          braces: {
+            name: 'Braces',
+            bn: 'ব্রেসেস',
+            img: 'assets/img-f777be56.jpg',
+            imgAlt: 'Smiling young patient wearing metal braces',
+            book: 'Braces',
+            price: 'Starting from ৳40,000',
+            priceNote: 'Average range in Bangladesh: ৳40,000 – ৳80,000 for the full braces treatment, depending on your case.',
+            desc: 'Crooked, crowded or gapped teeth are moved into line step by step with orthodontic braces. The doctor plans the full treatment first and checks your progress at regular visits, until your bite is straight and easy to clean.',
+            points: [
+              'Straightens crooked, crowded and gapped teeth',
+              'Full treatment plan explained before starting',
+              'Regular follow-up visits to track your progress'
+            ]
+          },
+          kids: {
+            name: 'Kids Dental Care',
+            bn: 'শিশুদের দাঁতের যত্ন',
+            img: 'assets/img-a782e2c0.jpg',
+            imgAlt: 'Young child happily having a dental check-up',
+            book: 'Kids Dental Care',
+            price: 'Starting from ৳500',
+            priceNote: 'Average range in Bangladesh: ৳500 – ৳1,500 per visit, depending on the treatment your child needs.',
+            desc: 'Children need dental care that feels friendly, not frightening. We check your child\u2019s teeth gently, treat small problems early, and teach simple habits — so they grow up with healthy teeth and no fear of the dentist.',
+            points: [
+              'Gentle, fear-free check-ups for children',
+              'Fillings and fluoride care for young teeth',
+              'Simple brushing and food habits explained to parents'
+            ]
+          },
+          implant: {
+            name: 'Dental Implants',
+            bn: 'ডেন্টাল ইমপ্ল্যান্ট',
+            img: 'assets/img-ba64edc8.jpg',
+            imgAlt: 'Dentist holding a dental implant model showing how an implant fits in the jaw',
+            book: 'Dental Implants',
+            price: 'Starting from ৳35,000',
+            priceNote: 'Average range in Bangladesh: ৳35,000 – ৳60,000 per implant, depending on the implant system used.',
+            desc: 'A missing tooth makes eating and smiling difficult. A dental implant is a permanent, fixed replacement that looks and feels like your own tooth — no removing it at night, and no support needed from the teeth beside it.',
+            points: [
+              'Permanent, natural-feeling replacement for missing teeth',
+              'Eat and smile with full confidence',
+              'Does not depend on the neighbouring teeth'
+            ]
+          }
+        };
+
+        var panel = document.getElementById('svcDetail');
+        if (!panel) return;
+        var img = document.getElementById('svcDetailImg');
+        var nameEl = document.getElementById('svcDetailName');
+        var bnEl = document.getElementById('svcDetailBn');
+        var descEl = document.getElementById('svcDetailDesc');
+        var priceEl = document.getElementById('svcDetailPrice');
+        var priceNoteEl = document.getElementById('svcDetailPriceNote');
+        var pointsEl = document.getElementById('svcDetailPoints');
+        var bookBtn = document.getElementById('svcBookBtn');
+        var cards = Array.prototype.slice.call(document.querySelectorAll('.svc[data-svc]'));
+        var openKey = null;
+        var currentBook = null;
+        /* Supabase hook: update a service's price/details from the live database. */
+        window.__udcUpdateService = function (key, patch) { if (SERVICES[key] && patch) { if (patch.price) SERVICES[key].price = patch.price; if (patch.priceNote) SERVICES[key].priceNote = patch.priceNote; if (patch.desc) SERVICES[key].desc = patch.desc; if (patch.bn) SERVICES[key].bn = patch.bn; } };
+        bookBtn.addEventListener('click', function () {
+          var sel = document.getElementById('fService');
+          if (sel && currentBook) sel.value = currentBook;
+        });
+        var checkSvg = '<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+
+        function closePanel() {
+          openKey = null;
+          panel.hidden = true;
+          cards.forEach(function (c) {
+            c.classList.remove('active');
+            c.setAttribute('aria-expanded', 'false');
+          });
+        }
+
+        function openPanel(key, card) {
+          var s = SERVICES[key];
+          if (!s) return;
+          openKey = key;
+          img.src = s.img;
+          img.alt = s.imgAlt;
+          nameEl.textContent = s.name;
+          bnEl.textContent = s.bn;
+          descEl.textContent = s.desc;
+          priceEl.textContent = s.price;
+          priceNoteEl.textContent = s.priceNote;
+          pointsEl.innerHTML = '';
+          s.points.forEach(function (p) {
+            var li = document.createElement('li');
+            li.innerHTML = checkSvg + '<span></span>';
+            li.querySelector('span').textContent = p;
+            pointsEl.appendChild(li);
+          });
+          panel.hidden = false;
+          cards.forEach(function (c) {
+            var on = c === card;
+            c.classList.toggle('active', on);
+            c.setAttribute('aria-expanded', on ? 'true' : 'false');
+          });
+          currentBook = s.book;
+          var rect = panel.getBoundingClientRect();
+          if (rect.top < 0 || rect.bottom > window.innerHeight) {
+            panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        }
+
+        cards.forEach(function (card) {
+          card.addEventListener('click', function () {
+            var key = card.getAttribute('data-svc');
+            if (openKey === key) closePanel();
+            else openPanel(key, card);
+          });
+        });
+      })();
+
+      (function () {
+        var track = document.getElementById('heroTrack');
+        if (!track) return;
+        var slider = document.getElementById('heroSlider');
+        var dotsBox = document.getElementById('heroDots');
+        var status = document.getElementById('heroStatus');
+        var total = track.children.length;
+        var idx = 0;
+        var timer = null;
+        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var dots = [];
+        for (var i = 0; i < total; i++) {
+          var d = document.createElement('button');
+          d.type = 'button';
+          d.className = 'hero-dot';
+          d.setAttribute('aria-label', 'Go to photo ' + (i + 1));
+          (function (n) {
+            d.addEventListener('click', function () { go(n); restart(); });
+          })(i);
+          dotsBox.appendChild(d);
+          dots.push(d);
+        }
+        function render() {
+          track.style.transform = 'translateX(-' + (idx * 100) + '%)';
+          for (var j = 0; j < dots.length; j++) {
+            dots[j].classList.toggle('active', j === idx);
+          }
+          status.textContent = 'Photo ' + (idx + 1) + ' of ' + total;
+        }
+        function go(n) { idx = ((n % total) + total) % total; render(); }
+        function start() { if (!reduceMotion && !timer) timer = setInterval(function () { go(idx + 1); }, 4000); }
+        function stop() { if (timer) { clearInterval(timer); timer = null; } }
+        function restart() { stop(); start(); }
+        document.getElementById('heroPrev').addEventListener('click', function () { go(idx - 1); restart(); });
+        document.getElementById('heroNext').addEventListener('click', function () { go(idx + 1); restart(); });
+        slider.addEventListener('mouseenter', stop);
+        slider.addEventListener('mouseleave', start);
+        slider.addEventListener('focusin', stop);
+        slider.addEventListener('focusout', start);
+        var startX = null;
+        slider.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; stop(); }, { passive: true });
+        slider.addEventListener('touchend', function (e) {
+          if (startX === null) return;
+          var dx = e.changedTouches[0].clientX - startX;
+          if (Math.abs(dx) > 40) go(idx + (dx < 0 ? 1 : -1));
+          startX = null;
+          start();
+        }, { passive: true });
+        render();
+        start();
+      })();
+    </script>
+
+    <script>
+      (function () {
+        var section = document.getElementById('admin');
+        if (!section) return;
+        var loginCard = document.getElementById('adminLoginCard');
+        var panel = document.getElementById('adminPanel');
+
+        document.getElementById('adminOpenLink').addEventListener('click', function (e) {
+          e.preventDefault();
+          section.hidden = false;
+          section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+
+        /* Tabs */
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.admin-tab'));
+        function showTab(key) {
+          tabs.forEach(function (t) {
+            var on = t.getAttribute('data-tab') === key;
+            t.classList.toggle('active', on);
+            t.setAttribute('aria-selected', on ? 'true' : 'false');
+            document.getElementById('pane-' + t.getAttribute('data-tab')).hidden = !on;
+          });
+        }
+        tabs.forEach(function (t) {
+          t.addEventListener('click', function () { showTab(t.getAttribute('data-tab')); });
+        });
+
+        /* Sample appointments (sketch data) */
+        var appointments = [
+          { id: 'sample-fatema', name: 'Fatema Khatun', phone: '01712-345678', service: 'Root Canal', when: 'Today · 11:00 AM', today: true, status: 'New' },
+          { id: 'sample-ariful', name: 'Md. Ariful Islam', phone: '01812-345678', service: 'Scaling & Polishing', when: 'Today · 12:30 PM', today: true, status: 'New' },
+          { id: 'sample-nusrat', name: 'Nusrat Jahan', phone: '01912-345678', service: 'Kids Dental Care', when: 'Today · 1:15 PM', today: true, status: 'Confirmed' },
+          { id: 'sample-rahim', name: 'Rahim Uddin', phone: '01612-345678', service: 'General check-up', when: 'Tomorrow · 10:30 AM', today: false, status: 'New' },
+          { id: 'sample-sumaiya', name: 'Sumaiya Akter', phone: '01512-345678', service: 'Teeth Whitening', when: 'Tomorrow · 12:00 PM', today: false, status: 'Confirmed' }
+        ];
+
+        function telHref(phone) { return 'tel:+88' + phone.replace(/[^0-9]/g, ''); }
+        var ADMIN_WA_NUM = '8801734103067';
+        var DOCTOR_WA_NUM = '8801742011251';
+        function waHref(num, a) {
+          var txt = [
+            'Appointment — Update Dental Care, Rajbari',
+            '',
+            'Patient name: ' + a.name,
+            'Phone: ' + a.phone,
+            'Treatment: ' + a.service,
+            'Date / time: ' + a.when,
+            'Status: ' + a.status
+          ].join('\n');
+          return 'https://wa.me/' + num + '?text=' + encodeURIComponent(txt);
+        }
+
+        function statusClass(status) {
+          if (status === 'Approved by Admin') return 'status-approved';
+          if (status === 'Rejected by Admin') return 'status-rejected';
+          if (status === 'Cancelled') return 'status-cancelled';
+          if (status === 'Confirmed') return 'status-confirmed';
+          return 'status-new';
+        }
+        function statusLabel(status) {
+          if (status === 'Approved by Admin') return '✓ Approved by Admin';
+          if (status === 'Rejected by Admin') return '✕ Rejected by Admin';
+          return status;
+        }
+        /* Approve / Reject popup */
+        var pendingDecision = null;
+        var decisionModal = document.getElementById('decisionModal');
+        var decisionIcon = document.getElementById('decisionIcon');
+        var decisionTitle = document.getElementById('decisionTitle');
+        var decisionText = document.getElementById('decisionText');
+        var decisionConfirm = document.getElementById('decisionConfirm');
+        var decisionCancel = document.getElementById('decisionCancel');
+        function openDecision(idx, type) {
+          var a = appointments[idx]; if (!a || !decisionModal) return;
+          pendingDecision = { idx: idx, type: type };
+          var isApprove = type === 'approve';
+          if (decisionIcon) { decisionIcon.textContent = isApprove ? '✓' : '✕'; decisionIcon.className = 'big-icon' + (isApprove ? '' : ' reject'); }
+          if (decisionTitle) decisionTitle.textContent = isApprove ? 'Approve this appointment?' : 'Reject this appointment?';
+          if (decisionText) decisionText.textContent = (isApprove ? 'Approve ' : 'Reject ') + a.name + ' — ' + a.service + ' · ' + a.when + '. The status will automatically turn to “' + (isApprove ? 'Approved by Admin' : 'Rejected by Admin') + '” and the same status will show in the patient’s appointment message area.';
+          if (decisionConfirm) { decisionConfirm.textContent = isApprove ? '✓ Approve' : '✕ Reject'; decisionConfirm.className = 'btn btn-small ' + (isApprove ? 'btn-approve' : 'btn-reject'); decisionConfirm.style.minHeight = '48px'; }
+          decisionModal.hidden = false;
+        }
+        function closeDecision() { if (decisionModal) decisionModal.hidden = true; pendingDecision = null; }
+        if (decisionCancel) decisionCancel.addEventListener('click', closeDecision);
+        if (decisionModal) decisionModal.addEventListener('click', function (e) { if (e.target === decisionModal) closeDecision(); });
+        if (decisionConfirm) decisionConfirm.addEventListener('click', function () {
+          if (!pendingDecision) return;
+          var status = pendingDecision.type === 'approve' ? 'Approved by Admin' : 'Rejected by Admin';
+          var idx2 = pendingDecision.idx;
+          closeDecision();
+          setStatus(idx2, status);
+        });
+
+        function apptCard(a, idx, withActions) {
+          var box = document.createElement('div');
+          box.className = 'appt';
+          if (a.id) box.setAttribute('data-appt-id', a.id);
+          var left = document.createElement('div');
+          var b = document.createElement('b'); b.className = 'name'; b.textContent = a.name;
+          var meta = document.createElement('span'); meta.className = 'meta';
+          meta.textContent = a.service + ' · ' + a.when + ' · ' + a.phone;
+          left.appendChild(b); left.appendChild(meta);
+          var pill = document.createElement('span');
+          pill.className = 'status-pill ' + statusClass(a.status);
+          pill.textContent = statusLabel(a.status);
+          box.appendChild(left); box.appendChild(pill);
+          if (withActions) {
+            var actions = document.createElement('div'); actions.className = 'appt-actions';
+            var decisionBtns = document.createElement('div'); decisionBtns.className = 'decision-btns';
+            var decided = (a.status === 'Approved by Admin' || a.status === 'Rejected by Admin' || a.status === 'Cancelled');
+            var approveBtn = document.createElement('button');
+            approveBtn.type = 'button'; approveBtn.className = 'btn btn-approve btn-small'; approveBtn.textContent = '✓ Approve'; approveBtn.setAttribute('aria-label', 'Approve appointment for ' + a.name);
+            approveBtn.disabled = decided;
+            (function (i) { approveBtn.addEventListener('click', function () { openDecision(i, 'approve'); }); })(idx);
+            var rejectBtn = document.createElement('button');
+            rejectBtn.type = 'button'; rejectBtn.className = 'btn btn-reject btn-small'; rejectBtn.textContent = '✕ Reject'; rejectBtn.setAttribute('aria-label', 'Reject appointment for ' + a.name);
+            rejectBtn.disabled = decided;
+            (function (i) { rejectBtn.addEventListener('click', function () { openDecision(i, 'reject'); }); })(idx);
+            decisionBtns.appendChild(approveBtn); decisionBtns.appendChild(rejectBtn);
+            var callBtn = document.createElement('a');
+            callBtn.className = 'btn btn-ghost btn-small'; callBtn.href = telHref(a.phone); callBtn.textContent = 'Call patient';
+            actions.appendChild(decisionBtns); actions.appendChild(callBtn);
+            box.appendChild(actions);
+            var waRow = document.createElement('div'); waRow.className = 'appt-wa';
+            var waBoth = document.createElement('button');
+            waBoth.type = 'button'; waBoth.className = 'btn btn-wa btn-small'; waBoth.textContent = 'Send to Both on WhatsApp — Admin 01734103067 & Dr. Riaz 01742011251';
+            (function (appt) {
+              waBoth.addEventListener('click', function () {
+                window.open(waHref(ADMIN_WA_NUM, appt), '_blank', 'noopener');
+                window.open(waHref(DOCTOR_WA_NUM, appt), '_blank', 'noopener');
+              });
+            })(a);
+            waRow.appendChild(waBoth);
+            box.appendChild(waRow);
+          }
+          return box;
+        }
+
+        function renderAppointments() {
+          var list = document.getElementById('apptList');
+          if (list) { list.innerHTML = ''; appointments.forEach(function (a, i) { list.appendChild(apptCard(a, i, true)); }); }
+          var todayList = document.getElementById('todayList');
+          if (todayList) {
+            todayList.innerHTML = '';
+            appointments.forEach(function (a, i) { if (a.today && a.status !== 'Cancelled' && a.status !== 'Rejected by Admin') todayList.appendChild(apptCard(a, i, false)); });
+            if (!todayList.children.length) todayList.innerHTML = '<p class="admin-note" style="margin:0">No appointments left for today.</p>';
+          }
+          var todayCount = appointments.filter(function (a) { return a.today && a.status !== 'Cancelled' && a.status !== 'Rejected by Admin'; }).length;
+          var newCount = appointments.filter(function (a) { return a.status === 'New'; }).length;
+          var stT = document.getElementById('statToday'); if (stT) stT.textContent = todayCount;
+          var stTot = document.getElementById('statTotal'); if (stTot) stTot.textContent = appointments.length;
+          var stN = document.getElementById('statNew'); if (stN) stN.textContent = newCount;
+          /* Sync the full list to the patient's appointment area, keyed by appointment id,
+             so sample / pre-existing appointments update there too. */
+          document.dispatchEvent(new CustomEvent('appointments-sync', { detail: { appointments: appointments.map(function (a) { return { id: a.id, name: a.name, phone: a.phone, service: a.service, when: a.when, status: a.status }; }) } }));
+        }
+
+        function setStatus(idx, status) {
+          /* Save the decision in Supabase (Admin login required). Only real database
+             rows can be updated: sample appointments (sample-*) are local only. The
+             status updates on this page either way, and the message below says
+             honestly whether Supabase saved it. */
+          var _name = appointments[idx] ? appointments[idx].name : '';
+          var _dbId = null;
+          if (window.udcUpdateAppointmentStatus && appointments[idx]) {
+            _dbId = (window.__udcDbIds && window.__udcDbIds[appointments[idx].id]) || (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(appointments[idx].id || '') ? appointments[idx].id : null);
+            if (_dbId) {
+              window.udcUpdateAppointmentStatus(_dbId, status).then(function (r) {
+                var m = document.getElementById('apptMsg');
+                if (!m) return;
+                if (r && r.ok) { m.textContent += ' Saved in Supabase ✔'; }
+                else { m.textContent += ' (Not saved in Supabase: ' + (r && r.error ? r.error : 'login required') + ' — please log in again.)'; }
+              });
+            }
+          }
+          appointments[idx].status = status;
+          renderAppointments();
+          var msg = document.getElementById('apptMsg');
+          if (msg) {
+            msg.textContent = status === 'Approved by Admin'
+              ? '✓ ' + _name + ' — Approved by Admin. The green ✓ Approved by Admin status now also shows in the patient’s appointment message area.'
+              : status === 'Rejected by Admin'
+                ? '✕ ' + _name + ' — Rejected by Admin. The red ✕ Rejected by Admin status now also shows in the patient’s appointment message area.'
+                : _name + ' — appointment marked as ' + status + '.';
+            if (!_dbId) msg.textContent += ' (Sample appointment — saved on this page only.)';
+            msg.classList.add('show');
+          }
+          document.dispatchEvent(new CustomEvent('appointment-decision', { detail: { id: appointments[idx].id, name: appointments[idx].name, phone: appointments[idx].phone, service: appointments[idx].service, when: appointments[idx].when, status: status } }));
+        }
+
+        document.addEventListener('patient-booking', function (ev) {
+          var d = ev.detail || {}; if (!d.name) return;
+          var exists = appointments.some(function (a) { return (d.id && a.id === d.id) || (a.name.toLowerCase() === d.name.toLowerCase() && a.phone === d.phone); });
+          if (!exists) appointments.unshift({ id: d.id || ('booking-' + Date.now()), name: d.name, phone: d.phone, service: d.service || 'General check-up', when: d.when || 'Today', today: true, status: 'New' });
+          renderAppointments();
+        });
+
+        /* Initial sync so the patient's status board lists every appointment (including samples) from page load */
+        renderAppointments();
+
+        /* Supabase hooks: add a real booking to the Admin list, update editor price. */
+        window.__udcAddAdminAppointment = function (a) { if (!a || !a.id) return; var exists = appointments.some(function (x) { return x.id === a.id; }); if (!exists) { appointments.unshift(a); renderAppointments(); } };
+        window.__udcUpdateSvcEditor = function (key, price, desc) { if (typeof svcData === 'undefined') return; for (var i = 0; i < svcData.length; i++) { if (svcData[i].key === key) { if (price) svcData[i].price = price; if (desc) svcData[i].desc = desc; } } };
+        /* Services editor */
+        var PHOTOS = ['assets/img-5509753e.jpg', 'assets/img-0ea29440.jpg', 'assets/img-5e512fc1.jpg', 'assets/img-f777be56.jpg', 'assets/img-a782e2c0.jpg', 'assets/img-ba64edc8.jpg', 'assets/img-765dbe6e.jpg', 'assets/img-f9eb1839.jpg'];
+        var svcData = [
+          { key: 'root', name: 'Root Canal', price: 'Starting from ৳3,000', desc: 'Save a painful, infected tooth with gentle single-visit root canal treatment.', img: 'assets/img-5509753e.jpg' },
+          { key: 'scaling', name: 'Scaling & Polishing', price: 'Starting from ৳1,000', desc: 'Remove plaque, tartar and stains for fresh breath and healthy gums.', img: 'assets/img-0ea29440.jpg' },
+          { key: 'whitening', name: 'Teeth Whitening', price: 'Starting from ৳8,000', desc: 'Safe, professional whitening for a visibly brighter smile in one sitting.', img: 'assets/img-5e512fc1.jpg' },
+          { key: 'braces', name: 'Braces', price: 'Starting from ৳40,000', desc: 'Straighten crooked and gapped teeth with planned orthodontic treatment.', img: 'assets/img-f777be56.jpg' },
+          { key: 'kids', name: 'Kids Dental Care', price: 'Starting from ৳500', desc: 'Friendly, fear-free check-ups, fillings and fluoride care for children.', img: 'assets/img-a782e2c0.jpg' },
+          { key: 'implant', name: 'Dental Implants', price: 'Starting from ৳35,000', desc: 'Permanent, natural-feeling replacement for missing teeth.', img: 'assets/img-ba64edc8.jpg' }
+        ];
+
+        function renderSvcEditor() {
+          var box = document.getElementById('svcEditorList');
+          box.innerHTML = '';
+          svcData.forEach(function (s, i) {
+            var wrap = document.createElement('div'); wrap.className = 'admin-svc';
+            var img = document.createElement('img'); img.src = s.img; img.alt = s.name + ' photo'; img.loading = 'lazy';
+            var body = document.createElement('div');
+            var h = document.createElement('h4'); h.textContent = s.name;
+            var form = document.createElement('form'); form.className = 'admin-form';
+            form.innerHTML =
+              '<div class="field"><label>Price (average, Bangladesh)</label><input type="text" class="f-price" /></div>' +
+              '<div class="field"><label>Details</label><textarea class="f-desc"></textarea></div>' +
+              '<div class="field"><label>Photo</label><select class="f-photo"></select></div>';
+            form.querySelector('.f-price').value = s.price;
+            form.querySelector('.f-desc').value = s.desc;
+            var sel = form.querySelector('.f-photo');
+            PHOTOS.forEach(function (p) {
+              var o = document.createElement('option'); o.value = p; o.textContent = p.replace('assets/', '');
+              if (p === s.img) o.selected = true;
+              sel.appendChild(o);
+            });
+            sel.addEventListener('change', function () { img.src = sel.value; });
+            var btn = document.createElement('button');
+            btn.type = 'submit'; btn.className = 'btn btn-primary btn-small'; btn.textContent = 'Preview change';
+            form.appendChild(btn);
+            form.addEventListener('submit', function (e) {
+              e.preventDefault();
+              s.price = form.querySelector('.f-price').value.trim() || s.price;
+              s.desc = form.querySelector('.f-desc').value.trim() || s.desc;
+              s.img = sel.value;
+              img.src = s.img;
+              var card = document.querySelector('.svc[data-svc="' + s.key + '"]');
+              if (card) {
+                card.querySelector('.svc-desc').textContent = s.desc;
+                card.querySelector('.svc-photo').src = s.img;
+              }
+              var detail = document.getElementById('svcDetail');
+              if (detail && !detail.hidden && document.getElementById('svcDetailName').textContent === s.name) {
+                document.getElementById('svcDetailPrice').textContent = s.price;
+                document.getElementById('svcDetailDesc').textContent = s.desc;
+                document.getElementById('svcDetailImg').src = s.img;
+              }
+              var msg = document.getElementById('svcMsg');
+              msg.textContent = s.name + ' updated on this page — price: ' + s.price + '. In the live admin this change is saved for every visitor.';
+              msg.classList.add('show');
+            });
+            body.appendChild(h); body.appendChild(form);
+            wrap.appendChild(img); wrap.appendChild(body);
+            box.appendChild(wrap);
+          });
+        }
+
+        /* Photos & reviews */
+        function bindPhotoInput(inputId, adminImgId, mainIndex) {
+          document.getElementById(inputId).addEventListener('change', function () {
+            var file = this.files && this.files[0];
+            if (!file) return;
+            var url = URL.createObjectURL(file);
+            document.getElementById(adminImgId).src = url;
+            var mains = document.querySelectorAll('#results .ba img');
+            if (mains[mainIndex]) mains[mainIndex].src = url;
+            var msg = document.getElementById('mediaMsg');
+            msg.textContent = 'New photo previewing in the Before & After section above. In the live admin it would be saved for every visitor.';
+            msg.classList.add('show');
+          });
+        }
+        bindPhotoInput('baBeforeFile', 'adminBaBefore', 0);
+        bindPhotoInput('baAfterFile', 'adminBaAfter', 1);
+
+        var reviews = [
+          { name: 'Fatema Khatun', treat: 'Root Canal patient · Rajbari Sadar', text: '“My tooth pain is fully gone after the root canal. The doctor explained everything first — no fear at all.”' },
+          { name: 'Md. Ariful Islam', treat: 'Scaling patient · Rajbari', text: '“Scaling and polishing made my teeth feel brand new. Clean chamber, honest price, very polite behaviour.”' },
+          { name: 'Nusrat Jahan', treat: 'Mother of a young patient · Rajbari', text: '“My daughter used to fear dentists. Here she finished her filling smiling. Best dental care in Rajbari.”' }
+        ];
+
+        function renderReviews() {
+          var box = document.getElementById('revAdminList');
+          box.innerHTML = '';
+          reviews.forEach(function (r, i) {
+            var item = document.createElement('div'); item.className = 'rev-admin';
+            var head = document.createElement('div');
+            head.innerHTML = '<b></b> <span style="color:var(--gold)" aria-hidden="true">★★★★★</span><br /><span style="color:var(--ink-soft);font-size:0.88rem;font-weight:600"></span>';
+            head.querySelector('b').textContent = r.name;
+            head.querySelectorAll('span')[1].textContent = r.treat;
+            var del = document.createElement('button');
+            del.type = 'button'; del.className = 'btn btn-danger btn-small'; del.textContent = 'Remove';
+            del.addEventListener('click', function () {
+              var removed = reviews.splice(i, 1)[0];
+              var cards = document.querySelectorAll('#reviews .rev');
+              cards.forEach(function (c) { if (c.textContent.indexOf(removed.name) !== -1) c.remove(); });
+              renderReviews();
+              var msg = document.getElementById('mediaMsg');
+              msg.textContent = 'Review by ' + removed.name + ' removed from this page (preview only).';
+              msg.classList.add('show');
+            });
+            var p = document.createElement('p'); p.textContent = r.text;
+            item.appendChild(head); item.appendChild(del); item.appendChild(p);
+            box.appendChild(item);
+          });
+          if (!reviews.length) box.innerHTML = '<p class="admin-note">No reviews left. Add one below.</p>';
+        }
+
+        document.getElementById('addReviewForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          var name = document.getElementById('revName').value.trim();
+          var treat = document.getElementById('revTreat').value.trim();
+          var text = document.getElementById('revText').value.trim();
+          if (!name || !treat || !text) return;
+          reviews.push({ name: name, treat: treat, text: '“' + text.replace(/^“|”$/g, '') + '”' });
+          renderReviews();
+          var grid = document.querySelector('#reviews .rev-grid');
+          if (grid) {
+            var card = document.createElement('article'); card.className = 'rev';
+            var initials = name.split(/\s+/).map(function (w) { return w.charAt(0); }).join('').slice(0, 2).toUpperCase();
+            card.innerHTML = '<div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p></p><div class="rev-person"><span aria-hidden="true" style="width:54px;height:54px;border-radius:50%;background:var(--accent-soft);color:var(--teal-deep);display:grid;place-items:center;font-weight:800;flex:none"></span><div><b></b><span></span></div></div>';
+            card.querySelector('p').textContent = '“' + text.replace(/^“|”$/g, '') + '”';
+            card.querySelector('.rev-person span').textContent = initials;
+            card.querySelector('.rev-person b').textContent = name;
+            card.querySelector('.rev-person div span').textContent = treat;
+            grid.appendChild(card);
+          }
+          this.reset();
+          var msg = document.getElementById('mediaMsg');
+          msg.textContent = 'Review by ' + name + ' added — see it in the Patient Reviews section on this page.';
+          msg.classList.add('show');
+        });
+
+        /* Clinic settings */
+        document.getElementById('settingsForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          var p1 = document.getElementById('setPhone1').value.trim();
+          var p2 = document.getElementById('setPhone2').value.trim();
+          var addr = document.getElementById('setAddress').value.trim();
+          var hours = document.getElementById('setHours').value.trim();
+          var fb = document.getElementById('setFb').value.trim();
+          document.querySelectorAll('footer.site .foot-links a[href^="tel:"]').forEach(function (a, i) {
+            if (i === 0 && p1) { a.textContent = p1; a.href = 'tel:+88' + p1.replace(/[^0-9]/g, ''); }
+            if (i === 1 && p2) { a.textContent = p2; a.href = 'tel:+88' + p2.replace(/[^0-9]/g, ''); }
+          });
+          document.querySelectorAll('footer.site a[href*="facebook.com"]').forEach(function (a) { if (fb) a.href = fb; });
+          document.querySelectorAll('#facebook .fb-actions a').forEach(function (a) { if (fb) a.href = fb; });
+          var msg = document.getElementById('settingsMsg');
+          msg.textContent = 'Preview updated — Phone: ' + p1 + (p2 ? ' · ' + p2 : '') + ' · Address: ' + addr + ' · Hours: ' + hours + '. The footer contact links on this page now use these details. In the live admin the change is saved for every visitor.';
+          msg.classList.add('show');
+        });
+
+        /* Login / logout — REAL Supabase Auth. Only sksajeebkhan003@gmail.com may
+           open the panel. The password is checked by Supabase, never by this page,
+           and is never stored. The access token lives in sessionStorage only. */
+        var loginError = document.getElementById('adminLoginError');
+        var loginBtn = document.getElementById('adminLoginBtn');
+        function showLoginError(text) { if (loginError) { loginError.textContent = text; loginError.hidden = false; } }
+        function enterPanel(noScroll) {
+          loginCard.hidden = true;
+          panel.hidden = false;
+          if (loginError) loginError.hidden = true;
+          renderAppointments();
+          renderSvcEditor();
+          renderReviews();
+          showTab('dashboard');
+          if (window.udcLoadAppointments) window.udcLoadAppointments();
+          if (!noScroll) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        document.getElementById('adminLoginForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (loginError) loginError.hidden = true;
+          var email = (document.getElementById('adminEmail').value || '').trim();
+          var pass = document.getElementById('adminPass').value || '';
+          if (email.toLowerCase() !== 'sksajeebkhan003@gmail.com') { showLoginError('Only the clinic admin (sksajeebkhan003@gmail.com) can log in here.'); return; }
+          if (!window.udcAdminLogin) { showLoginError('Supabase is not connected yet — please try again later.'); return; }
+          if (loginBtn) { loginBtn.disabled = true; loginBtn.textContent = 'Logging in…'; }
+          window.udcAdminLogin(email, pass).then(function (r) {
+            if (loginBtn) { loginBtn.disabled = false; loginBtn.textContent = 'Login to Admin Panel'; }
+            if (!r.ok) { showLoginError(r.error || 'Login failed — please check your email and password.'); document.getElementById('adminPass').value = ''; return; }
+            var who = (r.data && r.data.user && r.data.user.email) || email;
+            if (who.toLowerCase() !== 'sksajeebkhan003@gmail.com') { if (window.udcAdminLogout) window.udcAdminLogout(); showLoginError('Only the clinic admin (sksajeebkhan003@gmail.com) can log in here.'); return; }
+            enterPanel();
+          });
+        });
+        document.getElementById('adminLogout').addEventListener('click', function () {
+          if (window.udcAdminLogout) window.udcAdminLogout();
+          panel.hidden = true;
+          loginCard.hidden = false;
+          document.getElementById('adminLoginForm').reset();
+          if (loginError) loginError.hidden = true;
+          section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        /* If the Admin already has a session in this tab, open the panel straight away. */
+        if (window.udcIsAdminLoggedIn && window.udcIsAdminLoggedIn()) { enterPanel(true); }
+      })();
+    </script>
+
+    <script>
+      /* Smart Call: mobile = "Call Now" + phone call (tel:+8801742011251),
+         computer = "WhatsApp Call" + WhatsApp (wa.me).
+         wa.me opens the clinic's WhatsApp chat where the call button starts a WhatsApp call —
+         WhatsApp does not offer a web link that dials a call directly without opening the chat first.
+         Detection is viewport-first: a phone-width screen is always treated as mobile,
+         whatever user-agent the browser reports, so the button can never show
+         "WhatsApp Call" on a phone or "Call Now" (tel:) on a wide computer screen. */
+      (function () {
+        var CLINIC_TEL = 'tel:+8801742011251';
+        var CLINIC_WA = 'https://wa.me/8801742011251';
+        function isMobileDevice() {
+          if (window.innerWidth <= 900) return true;
+          var ua = navigator.userAgent || '';
+          if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini|Mobile/i.test(ua)) return true;
+          if (navigator.userAgentData && typeof navigator.userAgentData.mobile === 'boolean' && navigator.userAgentData.mobile) return true;
+          if (window.matchMedia && window.matchMedia('(pointer: coarse)').matches && 'ontouchstart' in window && Math.min(window.innerWidth, window.innerHeight) < 1024) return true;
+          return false;
+        }
+        function applySmartCall() {
+          var mobile = isMobileDevice();
+          document.querySelectorAll('.smart-call').forEach(function (el) {
+            var tel = el.getAttribute('data-tel') || CLINIC_TEL;
+            var wa = el.getAttribute('data-wa') || CLINIC_WA;
+            el.setAttribute('href', mobile ? tel : wa);
+            if (!mobile) { el.setAttribute('target', '_blank'); el.setAttribute('rel', 'noopener'); }
+            else { el.removeAttribute('target'); el.removeAttribute('rel'); }
+            el.setAttribute('aria-label', mobile
+              ? 'Call Update Dental Care on 01742-011251 by phone'
+              : 'Call Update Dental Care on WhatsApp — 01742-011251');
+            el.setAttribute('title', mobile ? 'Phone call — 01742-011251' : 'WhatsApp call — 01742-011251');
+            var label = el.querySelector('.smart-call-label');
+            if (label) {
+              /* Exact labels: mobile always "Call Now", computer always "WhatsApp Call" */
+              label.textContent = mobile ? 'Call Now' : 'WhatsApp Call';
+            }
+          });
+          /* Notes under the buttons describe only the current device's behaviour */
+          document.querySelectorAll('.smart-call-note').forEach(function (note) {
+            note.textContent = mobile
+              ? 'Phone call — tap to call 01742-011251'
+              : 'WhatsApp call — tap to open WhatsApp';
+          });
+          document.documentElement.setAttribute('data-call-mode', mobile ? 'phone' : 'whatsapp');
+        }
+        document.querySelectorAll('.smart-call').forEach(function (el) {
+          el.addEventListener('click', function (e) {
+            /* Re-check at tap/click time so resizing or device change is honoured */
+            var mobile = isMobileDevice();
+            var tel = el.getAttribute('data-tel') || CLINIC_TEL;
+            var wa = el.getAttribute('data-wa') || CLINIC_WA;
+            if (mobile) {
+              if (el.getAttribute('href') !== tel) el.setAttribute('href', tel);
+              /* let the tel: link work normally */
+            } else {
+              e.preventDefault();
+              window.open(wa, '_blank', 'noopener');
+            }
+          });
+        });
+        applySmartCall();
+        var resizeTimer = null;
+        window.addEventListener('resize', function () {
+          if (resizeTimer) clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(applySmartCall, 200);
+        });
+      })();
+    </script>
+  </body>
+</html>
