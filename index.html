@@ -235,6 +235,7 @@
       }
       .fb-badge { width: 76px; height: 76px; border-radius: 20px; background: rgba(255,255,255,0.16); display: grid; place-items: center; }
       .fb-badge svg { width: 42px; height: 42px; fill: #fff; }
+      .fb-logo { width: 76px; height: 76px; border-radius: 50%; object-fit: cover; background: #fff; flex: none; }
       .fb-card h2 { margin: 0 0 6px; font-size: clamp(1.45rem, 3vw, 1.9rem); letter-spacing: -0.01em; }
       .fb-card p { margin: 0; color: rgba(255,255,255,0.88); max-width: 34rem; }
       .fb-actions { display: flex; flex-direction: column; gap: 10px; }
@@ -423,6 +424,8 @@
         .brand-sub { display: none; }
         .brand-name { font-size: 1rem; }
         .btn-call { padding: 10px 14px; font-size: 0.88rem; }
+        .mobile-bar .btn { white-space: nowrap; font-size: 0.92rem; padding: 12px 6px; min-height: 46px; }
+        .hero-slide img { aspect-ratio: 4 / 3; object-position: center 22%; }
         .mobile-bar {
           display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
           position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
@@ -519,7 +522,7 @@
             </div>
             <div class="quick">
               <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-              <div><b>Chamber hours</b><span>10:30 AM – 2:00 PM</span><small>Call ahead to book your slot</small></div>
+              <div><b>Chamber hours</b><span>10:30 AM – 2:00 PM & 4:00 PM – 9:00 PM</span><small>Call ahead to book your slot</small></div>
             </div>
             <div class="quick">
               <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
@@ -537,7 +540,7 @@
             <p>Experienced, careful treatment — explained in simple words before we begin.</p>
           </div>
           <div class="doctor-card">
-            <img src="assets/img-51cb9321.jpg" alt="Dr. Riazul Islam (Riaz) in his white coat at Update Dental Care, Rajbari" width="330" height="515" loading="lazy" />
+            <img src="assets/doctor-riaz.jpg" alt="Dr. Riazul Islam (Riaz) in his white coat at Update Dental Care, Rajbari" width="1088" height="1360" loading="lazy" />
             <div class="doctor-body">
               <h3>Dr. Riazul Islam</h3>
               <p class="doctor-role">Oral &amp; Dental Surgeon</p>
@@ -704,9 +707,7 @@
       <section id="facebook">
         <div class="wrap">
           <div class="fb-card">
-            <span class="fb-badge" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>
-            </span>
+            <img class="fb-logo" src="assets/img-9374ee42.png" alt="Update Dental Care Rajbari logo" width="480" height="480" />
             <div>
               <h2>Follow us on Facebook</h2>
               <p>Our <strong>Update Dental Care</strong> Facebook Page shares dental problem-and-cure posters, everyday care tips and clinic updates from Rajbari.</p>
@@ -801,7 +802,7 @@
                 </li>
                 <li>
                   <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-                  <div><b>Chamber hours</b><span>10:30 AM – 2:00 PM</span></div>
+                  <div><b>Chamber hours</b><span>10:30 AM – 2:00 PM & 4:00 PM – 9:00 PM</span></div>
                 </li>
                 <li>
                   <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" style="stroke:none"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2z"/></svg></span>
@@ -988,7 +989,7 @@
                 </div>
                 <div class="field">
                   <label for="setHours">Chamber hours</label>
-                  <input id="setHours" type="text" value="10:30 AM – 2:00 PM" required />
+                  <input id="setHours" type="text" value="10:30 AM – 2:00 PM & 4:00 PM – 9:00 PM" required />
                 </div>
                 <div class="field">
                   <label for="setFb">Facebook Page link</label>
@@ -1015,7 +1016,7 @@
           </div>
           <div>
             <h4>Visit us</h4>
-            <p>Panna Chattor, Nannu Tower,<br />Rajbari, Bangladesh<br />Chamber hours: 10:30 AM – 2:00 PM</p>
+            <p>Panna Chattor, Nannu Tower,<br />Rajbari, Bangladesh<br />Chamber hours: 10:30 AM – 2:00 PM & 4:00 PM – 9:00 PM</p>
           </div>
           <div>
             <h4>Contact</h4>
@@ -1221,7 +1222,7 @@
           if (kind === 'Approved by Admin') {
             patientBox.classList.add('approved');
             if (patientIcon) patientIcon.textContent = '✓';
-            if (patientText) patientText.textContent = '✓ Approved by Admin — Sajeeb Khan approved' + (name ? ' ' + name + '’s' : ' your') + ' appointment. Please come at chamber hours 10:30 AM – 2:00 PM.';
+            if (patientText) patientText.textContent = '✓ Approved by Admin — Sajeeb Khan approved' + (name ? ' ' + name + '’s' : ' your') + ' appointment. Please come at chamber hours 10:30 AM – 2:00 PM & 4:00 PM – 9:00 PM.';
           } else if (kind === 'Rejected by Admin') {
             patientBox.classList.add('rejected');
             if (patientIcon) patientIcon.textContent = '✕';
@@ -1273,7 +1274,7 @@
             line.className = 'decision-line';
             if (a.status === 'Approved by Admin') {
               line.classList.add('show', 'ok');
-              line.textContent = '✓ Approved by Admin — Sajeeb Khan approved this appointment. Please come at chamber hours 10:30 AM – 2:00 PM.';
+              line.textContent = '✓ Approved by Admin — Sajeeb Khan approved this appointment. Please come at chamber hours 10:30 AM – 2:00 PM & 4:00 PM – 9:00 PM.';
             } else if (a.status === 'Rejected by Admin') {
               line.classList.add('show', 'no');
               line.textContent = '✕ Rejected by Admin — Sajeeb Khan could not approve this appointment. Please call 01742-011251 to choose another time.';
@@ -1348,7 +1349,7 @@
             'Phone: ' + phone,
             'Treatment: ' + service,
             'Preferred date: ' + dateText,
-            'Chamber hours: 10:30 AM – 2:00 PM'
+            'Chamber hours: 10:30 AM – 2:00 PM & 4:00 PM – 9:00 PM'
           ];
           if (extra) lines.push('Message: ' + extra);
           lines.push('');
