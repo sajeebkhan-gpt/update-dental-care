@@ -247,6 +247,9 @@
 
       /* Appointment + visit */
       .book-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 16px; align-items: stretch; }
+      /* Let panels shrink on small phones instead of forcing the grid wider than the screen */
+      .book-grid > *, .patient-status-row > *, .appt > *, .visit-list li > * { min-width: 0; }
+      .patient-status-row .meta, .visit-list span, .visit-list a { overflow-wrap: anywhere; }
       .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 30px; box-shadow: var(--shadow); }
       .panel h3 { margin: 0 0 4px; font-size: 1.35rem; }
       .panel .sub { color: var(--ink-soft); margin: 0 0 20px; }
@@ -421,6 +424,10 @@
         .brand-name { font-size: 1rem; }
         .btn-call { padding: 10px 14px; font-size: 0.88rem; }
         .hero-slide img { aspect-ratio: 4 / 3; object-position: center 22%; }
+        .panel { padding: 22px 18px; }
+        .patient-status-row { grid-template-columns: 1fr; }
+        .patient-status-row .status-pill { justify-self: start; }
+        .appt { grid-template-columns: 1fr; }
       }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
