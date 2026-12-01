@@ -248,9 +248,7 @@
       /* Appointment + visit */
       .book-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 16px; align-items: stretch; }
       /* Let panels shrink on small phones instead of forcing the grid wider than the screen */
-      .book-grid > *, .patient-status-row > *, .appt > *, .visit-list li > * { min-width: 0; }
-      .patient-status-row .meta, .visit-list span, .visit-list a { overflow-wrap: anywhere; }
-      .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 30px; box-shadow: var(--shadow); }
+      .book-grid > *,      .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 30px; box-shadow: var(--shadow); }
       .panel h3 { margin: 0 0 4px; font-size: 1.35rem; }
       .panel .sub { color: var(--ink-soft); margin: 0 0 20px; }
       form.book { display: grid; gap: 14px; }
@@ -345,26 +343,7 @@
       .btn-reject:hover { background: #991b1b; color: #fff; }
       .btn-reject:disabled { opacity: 0.5; cursor: default; }
       .decision-btns { display: inline-flex; gap: 8px; flex-wrap: wrap; }
-      .decision-btns .btn { min-width: 118px; }
-      .patient-approval { border-radius: 12px; padding: 12px 14px; margin: 0 0 14px; font-weight: 700; font-size: 0.95rem; display: none; align-items: center; gap: 8px; }
-      .patient-approval.show { display: flex; }
-      .patient-approval.pending { background: #fff7db; color: #7a5200; border: 1px solid #f2cd72; }
-      .patient-approval.approved { background: #0b7a72; color: #fff; border: 1px solid #0b7a72; }
-      .patient-approval.rejected { background: #b91c1c; color: #fff; border: 1px solid #b91c1c; }
-      .patient-approval .tick { width: 26px; height: 26px; border-radius: 50%; background: #fff; color: #0b7a72; display: grid; place-items: center; font-weight: 900; flex: none; }
-      .patient-approval.rejected .tick { color: #b91c1c; }
-      .patient-board { margin-top: 22px; border-top: 1px dashed var(--line); padding-top: 18px; }
-      .patient-board h4 { margin: 0 0 4px; font-size: 1.05rem; }
-      .patient-board .sub2 { color: var(--ink-soft); font-size: 0.92rem; margin: 0 0 14px; }
-      .patient-status-list { display: grid; gap: 10px; }
-      .patient-status-row { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; background: var(--bg); }
-      .patient-status-row b { font-size: 0.98rem; }
-      .patient-status-row .meta { color: var(--ink-soft); font-size: 0.88rem; display: block; }
-      .patient-status-row .decision-line { grid-column: 1 / -1; font-weight: 700; font-size: 0.92rem; display: none; }
-      .patient-status-row .decision-line.show { display: block; }
-      .patient-status-row .decision-line.ok { color: var(--teal-deep); }
-      .patient-status-row .decision-line.no { color: #b91c1c; }
-      .approve-overlay, .decision-overlay { position: fixed; inset: 0; background: rgba(6,35,31,0.55); z-index: 100; display: grid; place-items: center; padding: 18px; }
+      .decision-btns .btn { min-width: 118px; }      .approve-overlay, .decision-overlay { position: fixed; inset: 0; background: rgba(6,35,31,0.55); z-index: 100; display: grid; place-items: center; padding: 18px; }
       .approve-overlay[hidden], .decision-overlay[hidden] { display: none; }
       .approve-dialog, .decision-dialog { background: var(--surface); color: var(--ink); border-radius: 20px; padding: 26px 24px; max-width: 420px; width: 100%; box-shadow: 0 20px 50px rgba(0,0,0,0.3); text-align: center; }
       .approve-dialog .big-tick, .decision-dialog .big-icon { width: 62px; height: 62px; border-radius: 50%; background: var(--accent-soft); color: var(--teal-deep); display: grid; place-items: center; font-size: 1.9rem; font-weight: 900; margin: 0 auto 12px; }
@@ -424,10 +403,7 @@
         .brand-name { font-size: 1rem; }
         .btn-call { padding: 10px 14px; font-size: 0.88rem; }
         .hero-slide img { aspect-ratio: 4 / 3; object-position: center 22%; }
-        .panel { padding: 22px 18px; }
-        .patient-status-row { grid-template-columns: 1fr; }
-        .patient-status-row .status-pill { justify-self: start; }
-        .appt { grid-template-columns: 1fr; }
+        .panel { padding: 22px 18px; }        .appt { grid-template-columns: 1fr; }
       }
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
@@ -764,7 +740,6 @@
                   <b>Your appointment message is ready ✔</b>
                   <p id="bookSummary">Check your details below, then tap the button to send to both numbers at once.</p>
                   <div class="wa-msg" id="bookWaMsg" aria-label="Appointment message preview"></div>
-                  <div class="patient-approval pending" id="patientApprovalStatus" role="status" aria-live="polite"><span class="tick" id="patientApprovalIcon" aria-hidden="true">⏳</span><span id="patientApprovalText">Waiting for Admin — Admin (Sajeeb Khan) will tap ✓ Approve or ✕ Reject.</span></div>
                   <div class="row">
                     <button class="btn btn-wa" id="waSendBothBtn" type="button" style="width:100%">
                       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px;flex:none"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
@@ -772,14 +747,9 @@
                     </button>
                   </div>
                   <p class="wa-numbers">Same message to both numbers: Admin (to confirm) <strong>01734103067</strong> &middot; Dr. Riaz <strong>01742011251</strong></p>
-                  <p class="wa-note">One tap opens <strong>both</strong> WhatsApp chats at the same time, with the same message ready to send in each &mdash; no need to tap twice. <strong>How approval works:</strong> Admin taps <strong>✓ Approve</strong> or <strong>✕ Reject</strong> in Admin → Appointments — a small popup appears to confirm, and your status above automatically turns to <strong>✓ Approved by Admin</strong> (green) or <strong>✕ Rejected by Admin</strong> (red). In the live site with WhatsApp Business, typing “Approve” or “Reject” on WhatsApp will do the same automatically.</p>
+                  <p class="wa-note">One tap opens <strong>both</strong> WhatsApp chats at the same time, with the same message ready to send in each &mdash; no need to tap twice. After you send the message, the clinic will confirm your appointment on WhatsApp or by phone call.</p>
                 </div>
               </form>
-              <div class="patient-board" id="patientBoard" aria-label="Appointment status from Admin">
-                <h4>Appointment status — from Admin</h4>
-                <p class="sub2">Every appointment below is updated by appointment. When Admin taps ✓ Approve or ✕ Reject for any appointment — including bookings already listed here — the same <strong>✓ Approved by Admin</strong> or <strong>✕ Rejected by Admin</strong> status appears here at the same time.</p>
-                <div class="patient-status-list" id="patientStatusList" role="status" aria-live="polite"></div>
-              </div>
             </div>
 
             <div class="panel" id="contact">
@@ -1163,6 +1133,8 @@
       };
       /* Load real bookings from public.appointments into the Admin list. */
       window.udcLoadAppointments = function () {
+        /* Admin only: patient bookings are never loaded for public visitors. */
+        if (!window.udcIsAdminLoggedIn || !window.udcIsAdminLoggedIn()) return Promise.resolve({ ok: false, error: 'Admin login required' });
         return window.udcSupabaseRequest('/rest/v1/appointments?select=id,patient_name,phone,treatment,preferred_date,preferred_time,message,status,created_at&order=created_at.desc&limit=50').then(function (r) {
           if (!r.ok || !r.data) return r;
           r.data.forEach(function (row) {
@@ -1186,7 +1158,7 @@
       document.addEventListener('DOMContentLoaded', function () {
         if (!window.UDC_SUPABASE.configured()) { console.warn('Update Dental Care: Supabase publishable key not set yet — services and bookings use the in-page fallback. Paste the publishable key in window.UDC_SUPABASE to connect.'); return; }
         window.udcLoadServices();
-        window.udcLoadAppointments();
+        /* Appointments load only after Admin login (see enterPanel) — never for public visitors. */
       });
     </script>
     <script>
@@ -1200,109 +1172,7 @@
         var DOCTOR_WA = '8801742011251'; /* 01742011251 */
         var lastWaUrlAdmin = '';
         var lastWaUrlDoctor = '';
-        var patientBox = document.getElementById('patientApprovalStatus');
-        var patientText = document.getElementById('patientApprovalText');
-        var patientIcon = document.getElementById('patientApprovalIcon');
         window.__lastPatientName = '';
-        function setPatientStatus(kind, name) {
-          if (!patientBox) return;
-          patientBox.classList.add('show');
-          patientBox.classList.remove('pending', 'approved', 'rejected');
-          if (kind === 'Approved by Admin') {
-            patientBox.classList.add('approved');
-            if (patientIcon) patientIcon.textContent = '✓';
-            if (patientText) patientText.textContent = '✓ Approved by Admin — Sajeeb Khan approved' + (name ? ' ' + name + '’s' : ' your') + ' appointment. Please come at chamber hours 10:30 AM – 2:00 PM & 4:00 PM – 9:00 PM.';
-          } else if (kind === 'Rejected by Admin') {
-            patientBox.classList.add('rejected');
-            if (patientIcon) patientIcon.textContent = '✕';
-            if (patientText) patientText.textContent = '✕ Rejected by Admin — Sajeeb Khan could not approve' + (name ? ' ' + name + '’s' : ' this') + ' appointment. Please call 01742-011251 to choose another time.';
-          } else {
-            patientBox.classList.add('pending');
-            if (patientIcon) patientIcon.textContent = '⏳';
-            if (patientText) patientText.textContent = 'Waiting for Admin — Admin (Sajeeb Khan) will tap ✓ Approve or ✕ Reject.';
-          }
-        }
-        window.__setPatientStatus = setPatientStatus;
-        /* Per-appointment status board: keyed by appointment id, never by "last submitted name" */
-        var boardList = document.getElementById('patientStatusList');
-        var boardData = {}; /* id -> appointment */
-        var boardOrder = [];
-        function boardStatusClass(status) {
-          if (status === 'Approved by Admin') return 'status-approved';
-          if (status === 'Rejected by Admin') return 'status-rejected';
-          if (status === 'Cancelled') return 'status-cancelled';
-          if (status === 'Confirmed') return 'status-confirmed';
-          return 'status-new';
-        }
-        function boardStatusLabel(status) {
-          if (status === 'Approved by Admin') return '✓ Approved by Admin';
-          if (status === 'Rejected by Admin') return '✕ Rejected by Admin';
-          return status || 'New';
-        }
-        function renderPatientBoard() {
-          if (!boardList) return;
-          boardList.innerHTML = '';
-          if (!boardOrder.length) {
-            boardList.innerHTML = '<p class="sub2" style="margin:0">No appointments yet — submit the form above and your appointment will appear here.</p>';
-            return;
-          }
-          boardOrder.forEach(function (id) {
-            var a = boardData[id]; if (!a) return;
-            var row = document.createElement('div');
-            row.className = 'patient-status-row';
-            row.setAttribute('data-appt-id', id);
-            var left = document.createElement('div');
-            var b = document.createElement('b'); b.textContent = a.name;
-            var meta = document.createElement('span'); meta.className = 'meta';
-            meta.textContent = (a.service || '') + (a.when ? ' · ' + a.when : '') + (a.phone ? ' · ' + a.phone : '');
-            left.appendChild(b); left.appendChild(meta);
-            var pill = document.createElement('span');
-            pill.className = 'status-pill ' + boardStatusClass(a.status);
-            pill.textContent = boardStatusLabel(a.status);
-            var line = document.createElement('span');
-            line.className = 'decision-line';
-            if (a.status === 'Approved by Admin') {
-              line.classList.add('show', 'ok');
-              line.textContent = '✓ Approved by Admin — Sajeeb Khan approved this appointment. Please come at chamber hours 10:30 AM – 2:00 PM & 4:00 PM – 9:00 PM.';
-            } else if (a.status === 'Rejected by Admin') {
-              line.classList.add('show', 'no');
-              line.textContent = '✕ Rejected by Admin — Sajeeb Khan could not approve this appointment. Please call 01742-011251 to choose another time.';
-            }
-            row.appendChild(left); row.appendChild(pill); row.appendChild(line);
-            boardList.appendChild(row);
-          });
-        }
-        function upsertBoardAppt(a) {
-          if (!a || !a.id) return;
-          if (!boardData[a.id]) boardOrder.unshift(a.id);
-          boardData[a.id] = { id: a.id, name: a.name, phone: a.phone, service: a.service, when: a.when, status: a.status || 'New' };
-          renderPatientBoard();
-        }
-        window.__upsertPatientBoard = upsertBoardAppt;
-        document.addEventListener('appointments-sync', function (ev) {
-          var list = (ev.detail && ev.detail.appointments) || [];
-          /* Rebuild from Admin's full list so sample / pre-existing appointments sync too */
-          boardData = {}; boardOrder = [];
-          list.forEach(function (a) { if (a && a.id) { boardOrder.push(a.id); boardData[a.id] = { id: a.id, name: a.name, phone: a.phone, service: a.service, when: a.when, status: a.status || 'New' }; } });
-          renderPatientBoard();
-        });
-        document.addEventListener('appointment-decision', function (ev) {
-          var d = ev.detail || {};
-          if (!d.id && !d.name) return;
-          /* Update by appointment id — applies to ANY appointment, including sample ones,
-             not only the last booking submitted on this page. */
-          if (d.id && boardData[d.id]) {
-            boardData[d.id].status = d.status;
-            renderPatientBoard();
-          } else if (d.id) {
-            upsertBoardAppt(d);
-          }
-          /* The banner in the appointment message area always follows the latest decision,
-             whichever appointment it belongs to. */
-          setPatientStatus(d.status, d.name);
-          if (patientBox) patientBox.setAttribute('data-appt-id', d.id || '');
-        });
-        renderPatientBoard();
         if (waSendBothBtn) {
           waSendBothBtn.addEventListener('click', function () {
             if (!lastWaUrlAdmin || !lastWaUrlDoctor) return;
@@ -1352,9 +1222,6 @@
           window.__lastPatientName = name;
           var bookingId = 'booking-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8);
           window.__lastBookingId = bookingId;
-          if (patientBox) patientBox.setAttribute('data-appt-id', bookingId);
-          setPatientStatus('pending', name);
-          if (window.__upsertPatientBoard) window.__upsertPatientBoard({ id: bookingId, name: name, phone: phone, service: service, when: dateText, status: 'New' });
           document.dispatchEvent(new CustomEvent('patient-booking', { detail: { id: bookingId, name: name, phone: phone, service: service, when: dateText, today: true } }));
           /* Save this booking to Supabase (public.appointments) — does not block WhatsApp. */
           if (window.udcSaveAppointment) {
@@ -1734,9 +1601,6 @@
           var stT = document.getElementById('statToday'); if (stT) stT.textContent = todayCount;
           var stTot = document.getElementById('statTotal'); if (stTot) stTot.textContent = appointments.length;
           var stN = document.getElementById('statNew'); if (stN) stN.textContent = newCount;
-          /* Sync the full list to the patient's appointment area, keyed by appointment id,
-             so sample / pre-existing appointments update there too. */
-          document.dispatchEvent(new CustomEvent('appointments-sync', { detail: { appointments: appointments.map(function (a) { return { id: a.id, name: a.name, phone: a.phone, service: a.service, when: a.when, status: a.status }; }) } }));
         }
 
         function setStatus(idx, status) {
@@ -1762,14 +1626,13 @@
           var msg = document.getElementById('apptMsg');
           if (msg) {
             msg.textContent = status === 'Approved by Admin'
-              ? '✓ ' + _name + ' — Approved by Admin. The green ✓ Approved by Admin status now also shows in the patient’s appointment message area.'
+              ? '✓ ' + _name + ' — Approved by Admin. Please confirm with the patient on WhatsApp or by phone.'
               : status === 'Rejected by Admin'
-                ? '✕ ' + _name + ' — Rejected by Admin. The red ✕ Rejected by Admin status now also shows in the patient’s appointment message area.'
+                ? '✕ ' + _name + ' — Rejected by Admin. Please let the patient know on WhatsApp or by phone.'
                 : _name + ' — appointment marked as ' + status + '.';
             if (!_dbId) msg.textContent += ' (Sample appointment — saved on this page only.)';
             msg.classList.add('show');
           }
-          document.dispatchEvent(new CustomEvent('appointment-decision', { detail: { id: appointments[idx].id, name: appointments[idx].name, phone: appointments[idx].phone, service: appointments[idx].service, when: appointments[idx].when, status: status } }));
         }
 
         document.addEventListener('patient-booking', function (ev) {
@@ -1779,7 +1642,7 @@
           renderAppointments();
         });
 
-        /* Initial sync so the patient's status board lists every appointment (including samples) from page load */
+        /* Initial Admin appointment list render (Admin panel only, hidden until login) */
         renderAppointments();
 
         /* Supabase hooks: add a real booking to the Admin list, update editor price. */
